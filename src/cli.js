@@ -6,6 +6,7 @@ import {serveBuild} from './lab/server.js';
 import {defaultScenarios, validateScenario} from './lab/scenarios.js';
 import {formatReport} from './release/report.js';
 import {readReport, reevaluateReport} from './release/replay.js';
+import {compareStreamBuilds, formatStreamComparison} from './release/streamCompare.js';
 
 const {positionals, values} = parseArgs({
   allowPositionals: true,
@@ -15,6 +16,8 @@ const {positionals, values} = parseArgs({
     config: {type: 'string'},
     build: {type: 'string'},
     report: {type: 'string'},
+    baseline: {type: 'string'},
+    candidate: {type: 'string'},
   },
 });
 
@@ -50,6 +53,19 @@ async function run() {
     const result = config ? reevaluateReport(stored, config.budgets) : stored;
     console.log(formatReport(result));
     if (!result.passed) process.exitCode = 2;
+  } else if (command === 'stream-compare') {
+    if (!values.baseline || !values.candidate) {
+      throw new Error('stream-compare requires --baseline <build-dir> and --candidate <build-dir>');
+    }
+    const config = values.config ? JSON.parse(await fs.readFile(values.config, 'utf8')) : {};
+    const {report, location} = await compareStreamBuilds({
+      baselineRoot: values.baseline,
+      candidateRoot: values.candidate,
+      scenarios: config.scenarios,
+      output: values.output ?? 'reports/stream-compare',
+    });
+    console.log(formatStreamComparison(report));
+    console.log('Comparison saved to ' + location);
   } else {
     throw new Error('unknown command ' + command);
   }

@@ -70,7 +70,8 @@ test('real Chromium compares equivalent workflows in actual single bundle and sp
     assert.equal(candidate.grouped.startup.cacheHits, 0);
     assert.ok(candidate.durations.startup > 0);
     assert.ok(candidate.durations.filter >= 0);
-    assert.ok(candidate.history.some(item => item.path === '/api/orders' && item.status === 200));
+    assert.ok(candidate.history.some(item =>
+      (item.path === '/api/orders' || item.path === '/api/catalog') && item.status === 200));
     assert.ok(candidate.coverage[0].cumulative.some(item => item.name === split.manifest.entry && item.used > 0));
   }
   const detailed = split.measurements[0];
@@ -146,13 +147,19 @@ test('actual browser filtering, paging, and comparison persist across navigation
     await page.locator('[data-select="' + first + '"]').click();
     assert.equal(await page.locator('#selection-count').textContent(), '1');
     await page.locator('#next').click();
+    await page.waitForFunction(() => /^2 \//.test(document.getElementById('page-number').textContent));
     assert.match(await page.locator('#page-number').textContent(), /^2 /);
     const ids = await page.locator('article').evaluateAll(items => items.map(item => item.dataset.order));
     assert.deepEqual(ids, expected.slice(30, 60).map(item => item.id));
+    const publicFiltered = selectOrders(server.orders, {sector: 'public'});
     await page.locator('#sector').selectOption('public');
     await page.locator('#filter').click();
+    await page.waitForFunction(
+      count => document.getElementById('results').getAttribute('data-count') === String(count),
+      publicFiltered.length,
+    );
     assert.equal(await page.locator('#selection-count').textContent(), '1');
-    const filtered = selectOrders(server.orders, {sector: 'public'});
+    const filtered = publicFiltered;
     assert.equal(await page.locator('#results').getAttribute('data-count'), String(filtered.length));
     await page.locator('#compare').click();
     await page.waitForFunction(() => document.getElementById('panel').dataset.comparisonCount === '1');
@@ -162,6 +169,8 @@ test('actual browser filtering, paging, and comparison persist across navigation
     assert.equal(await page.locator('#panel').isVisible(), false);
     await page.locator('input[name=text]').fill('no-match');
     await page.locator('#filter').click();
+    await page.waitForFunction(() =>
+      document.getElementById('results').getAttribute('data-count') === '0');
     assert.equal(await page.locator('#results').getAttribute('data-count'), '0');
     assert.equal(await page.locator('#previous').isDisabled(), true);
     assert.equal(await page.locator('#next').isDisabled(), true);

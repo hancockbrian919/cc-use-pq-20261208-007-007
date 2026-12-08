@@ -5,6 +5,8 @@ export const defaultBudgets = {
   totalScriptBytes: 60000,
   startupMs: 5500,
   filterMs: 700,
+  streamMs: 4000,
+  streamLastMs: 600,
   detailMs: 3000,
   compareMs: 1200,
   startupTransferBytes: 700000,
@@ -16,6 +18,8 @@ const units = {
   totalScriptBytes: 'bytes',
   startupMs: 'ms',
   filterMs: 'ms',
+  streamMs: 'ms',
+  streamLastMs: 'ms',
   detailMs: 'ms',
   compareMs: 'ms',
   startupTransferBytes: 'bytes',
@@ -84,6 +88,13 @@ export function aggregateScenario(scenario, measurements, buildId, budgets) {
   const metrics = {};
   for (const phase of ['startup', ...scenario.actions]) {
     metrics[phase + 'Ms'] = summarize(measurements.map(item => item.durations[phase]));
+  }
+  if (scenario.actions.includes('stream')) {
+    const lastLatencies = measurements.map(item => item.observed?.stream?.lastLatencyMs);
+    if (lastLatencies.some(value => typeof value !== 'number' || !Number.isFinite(value) || value < 0)) {
+      throw new Error('stream scenario missing last-operation latency evidence');
+    }
+    metrics.streamLastMs = summarize(lastLatencies);
   }
   metrics.startupTransferBytes = summarize(measurements.map(item =>
     item.navigation.transferBytes + item.grouped.startup.transferBytes));

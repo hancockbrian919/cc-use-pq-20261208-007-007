@@ -1,0 +1,17 @@
+{
+  "note": "Pre-change baseline measured BEFORE any source edit: commit a3c17e9 build (src/market/page.js original synchronous full-catalog page) served by the original src/lab/server.js which sent /api/orders JSON uncompressed. Same Chromium 141, CPU throttling rate 5, viewport 390x844, fresh context, cache disabled. Script: /tmp/market-work/probe-baseline.mjs (serialized sector/maxDuration/sort sequence + paging).",
+  "orderCount": 10000,
+  "cpuRate": 5,
+  "viewport": {"width": 390, "height": 844},
+  "firstScreenTransferBytes": 1877543,
+  "navigationTransferBytes": 1193,
+  "apiOrdersTransferBytes": 1871106,
+  "apiOrdersRawBytes": 1870806,
+  "gzipCatalogBytesAtLevel6": 150025,
+  "sessionLongTasks": [{"durationMs": 84}],
+  "sessionBlockingMs": 34,
+  "worstSynchronousFilterMarkMs": 8.9,
+  "postChangeCandidateFirstScreenTransferBytes": 11064,
+  "postChangeStreamPhaseBlockingMs": 0,
+  "measuredAt": "2026-12-08"
+}

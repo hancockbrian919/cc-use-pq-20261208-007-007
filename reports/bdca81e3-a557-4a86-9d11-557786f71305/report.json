@@ -1,0 +1,3396 @@
+{
+  "schema": 1,
+  "createdAt": "2026-12-08T13:25:42.431Z",
+  "results": [
+    {
+      "build": {
+        "id": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020",
+        "variant": "split",
+        "initialBytes": 17523,
+        "initialGzipBytes": 5676,
+        "lazyBytes": 3859,
+        "totalScriptBytes": 21382,
+        "initialScripts": [
+          "assets/page-ef70dbb8.js"
+        ],
+        "lazyScripts": [
+          "assets/detail-959a05f5.js"
+        ]
+      },
+      "budgets": {
+        "initialGzipBytes": 16000,
+        "totalScriptBytes": 60000,
+        "startupMs": 8000,
+        "filterMs": 1500,
+        "streamMs": 4000,
+        "streamLastMs": 500,
+        "detailMs": 3000,
+        "compareMs": 1200,
+        "startupTransferBytes": 700000,
+        "blockingMs": 400
+      },
+      "assetChecks": [
+        {
+          "metric": "initialGzipBytes",
+          "unit": "bytes",
+          "actual": 5676,
+          "limit": 16000,
+          "passed": true,
+          "excess": 0
+        },
+        {
+          "metric": "totalScriptBytes",
+          "unit": "bytes",
+          "actual": 21382,
+          "limit": 60000,
+          "passed": true,
+          "excess": 0
+        }
+      ],
+      "scenarios": [
+        {
+          "scenario": {
+            "name": "stream-small",
+            "orderCount": 240,
+            "sector": "",
+            "actions": [
+              "stream"
+            ],
+            "latencyMs": 20,
+            "bandwidthKbps": 5000,
+            "cpuRate": 5,
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "samples": 2,
+            "detailDelayMs": 0,
+            "debounceMs": 120,
+            "streamGapMs": 45,
+            "streamPageTurns": 3
+          },
+          "browserVersion": "141.0.7390.37",
+          "metrics": {
+            "startupMs": {
+              "count": 2,
+              "min": 252,
+              "median": 252,
+              "p90": 291,
+              "max": 291
+            },
+            "streamMs": {
+              "count": 2,
+              "min": 1141,
+              "median": 1141,
+              "p90": 1273,
+              "max": 1273
+            },
+            "streamLastMs": {
+              "count": 2,
+              "min": 28.5,
+              "median": 28.5,
+              "p90": 29.2,
+              "max": 29.2
+            },
+            "startupTransferBytes": {
+              "count": 2,
+              "min": 9691,
+              "median": 9691,
+              "p90": 9691,
+              "max": 9691
+            },
+            "blockingMs": {
+              "count": 2,
+              "min": 32,
+              "median": 32,
+              "p90": 50,
+              "max": 50
+            }
+          },
+          "checks": [
+            {
+              "metric": "startupMs",
+              "unit": "ms",
+              "actual": 291,
+              "limit": 8000,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "streamMs",
+              "unit": "ms",
+              "actual": 1273,
+              "limit": 4000,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "streamLastMs",
+              "unit": "ms",
+              "actual": 29.2,
+              "limit": 500,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "startupTransferBytes",
+              "unit": "bytes",
+              "actual": 9691,
+              "limit": 700000,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "blockingMs",
+              "unit": "ms",
+              "actual": 50,
+              "limit": 400,
+              "passed": true,
+              "excess": 0
+            }
+          ],
+          "passed": true
+        },
+        {
+          "scenario": {
+            "name": "stream-near-limit",
+            "orderCount": 12000,
+            "sector": "",
+            "actions": [
+              "stream"
+            ],
+            "latencyMs": 20,
+            "bandwidthKbps": 5000,
+            "cpuRate": 5,
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "samples": 2,
+            "detailDelayMs": 0,
+            "debounceMs": 120,
+            "streamGapMs": 45,
+            "streamPageTurns": 3
+          },
+          "browserVersion": "141.0.7390.37",
+          "metrics": {
+            "startupMs": {
+              "count": 2,
+              "min": 229.69999999925494,
+              "median": 229.69999999925494,
+              "p90": 314.69999999925494,
+              "max": 314.69999999925494
+            },
+            "streamMs": {
+              "count": 2,
+              "min": 1077.199999999255,
+              "median": 1077.199999999255,
+              "p90": 1111.7000000001863,
+              "max": 1111.7000000001863
+            },
+            "streamLastMs": {
+              "count": 2,
+              "min": 28.6,
+              "median": 28.6,
+              "p90": 29.5,
+              "max": 29.5
+            },
+            "startupTransferBytes": {
+              "count": 2,
+              "min": 9717,
+              "median": 9717,
+              "p90": 9717,
+              "max": 9717
+            },
+            "blockingMs": {
+              "count": 2,
+              "min": 11,
+              "median": 11,
+              "p90": 49,
+              "max": 49
+            }
+          },
+          "checks": [
+            {
+              "metric": "startupMs",
+              "unit": "ms",
+              "actual": 314.69999999925494,
+              "limit": 8000,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "streamMs",
+              "unit": "ms",
+              "actual": 1111.7000000001863,
+              "limit": 4000,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "streamLastMs",
+              "unit": "ms",
+              "actual": 29.5,
+              "limit": 500,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "startupTransferBytes",
+              "unit": "bytes",
+              "actual": 9717,
+              "limit": 700000,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "blockingMs",
+              "unit": "ms",
+              "actual": 49,
+              "limit": 400,
+              "passed": true,
+              "excess": 0
+            }
+          ],
+          "passed": true
+        },
+        {
+          "scenario": {
+            "name": "first-screen-10k",
+            "orderCount": 10000,
+            "sector": "",
+            "actions": [
+              "filter"
+            ],
+            "latencyMs": 20,
+            "bandwidthKbps": 5000,
+            "cpuRate": 5,
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "samples": 1,
+            "detailDelayMs": 0,
+            "debounceMs": 90,
+            "streamGapMs": 50,
+            "streamPageTurns": 3
+          },
+          "browserVersion": "141.0.7390.37",
+          "metrics": {
+            "startupMs": {
+              "count": 1,
+              "min": 238,
+              "median": 238,
+              "p90": 238,
+              "max": 238
+            },
+            "filterMs": {
+              "count": 1,
+              "min": 30.700000000186265,
+              "median": 30.700000000186265,
+              "p90": 30.700000000186265,
+              "max": 30.700000000186265
+            },
+            "startupTransferBytes": {
+              "count": 1,
+              "min": 11064,
+              "median": 11064,
+              "p90": 11064,
+              "max": 11064
+            },
+            "blockingMs": {
+              "count": 1,
+              "min": 17,
+              "median": 17,
+              "p90": 17,
+              "max": 17
+            }
+          },
+          "checks": [
+            {
+              "metric": "startupMs",
+              "unit": "ms",
+              "actual": 238,
+              "limit": 8000,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "filterMs",
+              "unit": "ms",
+              "actual": 30.700000000186265,
+              "limit": 1500,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "startupTransferBytes",
+              "unit": "bytes",
+              "actual": 11064,
+              "limit": 700000,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "blockingMs",
+              "unit": "ms",
+              "actual": 17,
+              "limit": 400,
+              "passed": true,
+              "excess": 0
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "evidence": [
+    {
+      "manifest": {
+        "schema": 1,
+        "variant": "split",
+        "entry": "assets/page-ef70dbb8.js",
+        "assets": {
+          "assets/detail-959a05f5.js": {
+            "type": "script",
+            "bytes": 3859,
+            "gzipBytes": 1431,
+            "sha256": "6c8a1c8cbfc7c73a1cae2346846991317ea74cf855e20ee20abcdf141e6acc20",
+            "imports": [
+              {
+                "name": "assets/page-ef70dbb8.js",
+                "kind": "import-statement"
+              }
+            ],
+            "modules": [
+              {
+                "source": "src/market/detail.js",
+                "bytes": 3606
+              }
+            ]
+          },
+          "assets/page-ef70dbb8.js": {
+            "type": "script",
+            "bytes": 17523,
+            "gzipBytes": 5676,
+            "sha256": "5e2a5af1b2c4c2e6438938da14a469d3a2134813785ebb7757c2eab48039f985",
+            "imports": [
+              {
+                "name": "assets/detail-959a05f5.js",
+                "kind": "dynamic-import"
+              },
+              {
+                "name": "assets/detail-959a05f5.js",
+                "kind": "dynamic-import"
+              }
+            ],
+            "modules": [
+              {
+                "source": "src/market/catalog.js",
+                "bytes": 1635
+              },
+              {
+                "source": "src/market/controller.js",
+                "bytes": 6985
+              },
+              {
+                "source": "src/market/page.js",
+                "bytes": 8537
+              }
+            ]
+          },
+          "index.html": {
+            "type": "document",
+            "bytes": 1647,
+            "gzipBytes": 892,
+            "sha256": "48155396e418f1cdbf9eedbe4b8a4a9047fe4fa5fed427f355bba5f28be7b159",
+            "imports": [],
+            "modules": []
+          },
+          "market.css": {
+            "type": "style",
+            "bytes": 2085,
+            "gzipBytes": 892,
+            "sha256": "bc3a14138e946d178424bc322960520db1727a5c2c51ab84b9c6d3daea2e349f",
+            "imports": [],
+            "modules": []
+          }
+        },
+        "id": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020"
+      },
+      "measurements": [
+        {
+          "schema": 1,
+          "buildId": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020",
+          "variant": "split",
+          "scenario": "stream-small",
+          "sample": 1,
+          "browserVersion": "141.0.7390.37",
+          "durations": {
+            "startup": 291,
+            "stream": 1141
+          },
+          "resources": [
+            {
+              "name": "market.css",
+              "kind": "style",
+              "phase": "startup",
+              "startMs": 37.40000000037253,
+              "durationMs": 34.200000000186265,
+              "transferBytes": 1192,
+              "encodedBytes": 892,
+              "decodedBytes": 2085,
+              "cached": false
+            },
+            {
+              "name": "assets/page-ef70dbb8.js",
+              "kind": "script",
+              "phase": "startup",
+              "startMs": 38.700000000186265,
+              "durationMs": 47.200000000186265,
+              "transferBytes": 5976,
+              "encodedBytes": 5676,
+              "decodedBytes": 17523,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 202.70000000018626,
+              "durationMs": 27.5,
+              "transferBytes": 1331,
+              "encodedBytes": 1031,
+              "decodedBytes": 5860,
+              "cached": false
+            },
+            {
+              "name": "favicon.ico",
+              "kind": "other",
+              "phase": "startup",
+              "startMs": 282.1000000005588,
+              "durationMs": 1,
+              "transferBytes": 0,
+              "encodedBytes": 0,
+              "decodedBytes": 0,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 508.1000000005588,
+              "durationMs": 24,
+              "transferBytes": 1205,
+              "encodedBytes": 905,
+              "decodedBytes": 5976,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 624.3000000007451,
+              "durationMs": 25.699999999254942,
+              "transferBytes": 916,
+              "encodedBytes": 616,
+              "decodedBytes": 3661,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 680.8000000007451,
+              "durationMs": 24,
+              "transferBytes": 917,
+              "encodedBytes": 617,
+              "decodedBytes": 3744,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 792,
+              "durationMs": 25,
+              "transferBytes": 1124,
+              "encodedBytes": 824,
+              "decodedBytes": 5772,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 866.6000000005588,
+              "durationMs": 28.59999999962747,
+              "transferBytes": 1146,
+              "encodedBytes": 846,
+              "decodedBytes": 5971,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 1026.6000000005588,
+              "durationMs": 28.299999999813735,
+              "transferBytes": 1046,
+              "encodedBytes": 746,
+              "decodedBytes": 5011,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 1089.800000000745,
+              "durationMs": 25.199999999254942,
+              "transferBytes": 1253,
+              "encodedBytes": 953,
+              "decodedBytes": 5874,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 1176.4000000003725,
+              "durationMs": 24.90000000037253,
+              "transferBytes": 1258,
+              "encodedBytes": 958,
+              "decodedBytes": 5845,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 1273.9000000003725,
+              "durationMs": 26.299999999813735,
+              "transferBytes": 1255,
+              "encodedBytes": 955,
+              "decodedBytes": 5787,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 1357.300000000745,
+              "durationMs": 25.5,
+              "transferBytes": 768,
+              "encodedBytes": 468,
+              "decodedBytes": 1015,
+              "cached": false
+            },
+            {
+              "name": "assets/detail-959a05f5.js",
+              "kind": "script",
+              "phase": "stream",
+              "startMs": 1441.300000000745,
+              "durationMs": 29.699999999254942,
+              "transferBytes": 1731,
+              "encodedBytes": 1431,
+              "decodedBytes": 3859,
+              "cached": false
+            }
+          ],
+          "grouped": {
+            "startup": {
+              "requests": 4,
+              "scriptDecodedBytes": 17523,
+              "scriptTransferBytes": 5976,
+              "transferBytes": 8499,
+              "dataTransferBytes": 1331,
+              "cacheHits": 0,
+              "scripts": [
+                "assets/page-ef70dbb8.js"
+              ]
+            },
+            "filter": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "stream": {
+              "requests": 11,
+              "scriptDecodedBytes": 3859,
+              "scriptTransferBytes": 1731,
+              "transferBytes": 12619,
+              "dataTransferBytes": 10888,
+              "cacheHits": 0,
+              "scripts": [
+                "assets/detail-959a05f5.js"
+              ]
+            },
+            "detail": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "compare": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            }
+          },
+          "longTasks": {
+            "startup": {
+              "count": 2,
+              "blockingMs": 50,
+              "maxMs": 93
+            },
+            "filter": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "stream": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "detail": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "compare": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            }
+          },
+          "observed": {
+            "initial": {
+              "count": 218,
+              "ids": [
+                "OP-00240",
+                "OP-00239",
+                "OP-00238",
+                "OP-00237",
+                "OP-00236",
+                "OP-00235",
+                "OP-00234",
+                "OP-00233",
+                "OP-00231",
+                "OP-00230",
+                "OP-00229",
+                "OP-00228",
+                "OP-00227",
+                "OP-00226",
+                "OP-00225",
+                "OP-00224",
+                "OP-00223",
+                "OP-00222",
+                "OP-00220",
+                "OP-00219",
+                "OP-00218",
+                "OP-00217",
+                "OP-00216",
+                "OP-00215",
+                "OP-00214",
+                "OP-00213",
+                "OP-00212",
+                "OP-00211",
+                "OP-00209",
+                "OP-00208"
+              ]
+            },
+            "stream": {
+              "count": 94,
+              "ids": [
+                "OP-00104",
+                "OP-00007",
+                "OP-00207",
+                "OP-00019",
+                "OP-00225",
+                "OP-00031",
+                "OP-00134",
+                "OP-00037",
+                "OP-00237",
+                "OP-00049",
+                "OP-00152",
+                "OP-00061",
+                "OP-00164",
+                "OP-00079",
+                "OP-00182",
+                "OP-00091",
+                "OP-00194",
+                "OP-00097",
+                "OP-00006",
+                "OP-00109",
+                "OP-00212",
+                "OP-00121",
+                "OP-00024",
+                "OP-00224",
+                "OP-00127",
+                "OP-00036",
+                "OP-00139",
+                "OP-00151",
+                "OP-00054",
+                "OP-00157"
+              ],
+              "finalQuery": {
+                "sector": "",
+                "skill": "",
+                "text": "",
+                "sort": "amount",
+                "maxDuration": "15",
+                "availableOnly": true
+              },
+              "finalKey": "|||amount|15|true",
+              "expectedPages": 4,
+              "selectedId": "OP-00240",
+              "selectedTitle": "电商项目 60",
+              "controller": true,
+              "lastLatencyMs": 29.2,
+              "inputCount": 17,
+              "lastInput": {
+                "target": "sector",
+                "value": "",
+                "at": 1088.7000000001863
+              },
+              "commits": [
+                {
+                  "seq": 1,
+                  "source": "startup",
+                  "key": "|||recent||true",
+                  "page": 0,
+                  "pages": 8,
+                  "count": 218,
+                  "startedAt": 200.1000000005588,
+                  "committedAt": 284.1000000005588,
+                  "latencyMs": 84
+                },
+                {
+                  "seq": 2,
+                  "source": "live",
+                  "key": "industry|||recent||true",
+                  "page": 0,
+                  "pages": 2,
+                  "count": 55,
+                  "startedAt": 507.40000000037253,
+                  "committedAt": 533.5,
+                  "latencyMs": 26.09999999962747
+                },
+                {
+                  "seq": 3,
+                  "source": "live",
+                  "key": "industry|||duration|12|true",
+                  "page": 0,
+                  "pages": 1,
+                  "count": 18,
+                  "startedAt": 623.4000000003725,
+                  "committedAt": 652.1000000005588,
+                  "latencyMs": 28.700000000186265
+                },
+                {
+                  "seq": 4,
+                  "source": "live",
+                  "key": "commerce|||duration|12|true",
+                  "page": 0,
+                  "pages": 1,
+                  "count": 19,
+                  "startedAt": 679.8000000007451,
+                  "committedAt": 707.7000000001863,
+                  "latencyMs": 27.899999999441206
+                },
+                {
+                  "seq": 5,
+                  "source": "live",
+                  "key": "commerce|||amount|20|true",
+                  "page": 0,
+                  "pages": 2,
+                  "count": 33,
+                  "startedAt": 791.9000000003725,
+                  "committedAt": 819.5,
+                  "latencyMs": 27.59999999962747
+                },
+                {
+                  "seq": 6,
+                  "source": "live",
+                  "key": "industry|||amount|20|true",
+                  "page": 0,
+                  "pages": 2,
+                  "count": 33,
+                  "startedAt": 865.6000000005588,
+                  "committedAt": 904,
+                  "latencyMs": 38.39999999944121
+                },
+                {
+                  "seq": 7,
+                  "source": "live",
+                  "key": "industry|||amount|15|true",
+                  "page": 0,
+                  "pages": 1,
+                  "count": 25,
+                  "startedAt": 1026.4000000003725,
+                  "committedAt": 1059.1000000005588,
+                  "latencyMs": 32.700000000186265
+                },
+                {
+                  "seq": 8,
+                  "source": "live",
+                  "key": "|||amount|15|true",
+                  "page": 0,
+                  "pages": 4,
+                  "count": 94,
+                  "startedAt": 1088.800000000745,
+                  "committedAt": 1117.9000000003725,
+                  "latencyMs": 29.09999999962747
+                }
+              ],
+              "finalCommit": {
+                "seq": 8,
+                "source": "live",
+                "latencyMs": 29.09999999962747
+              },
+              "legacyFilter": null,
+              "pageTurns": [
+                {
+                  "page": 2,
+                  "count": 30,
+                  "firstId": "OP-00066"
+                },
+                {
+                  "page": 3,
+                  "count": 30,
+                  "firstId": "OP-00161"
+                },
+                {
+                  "page": 4,
+                  "count": 4,
+                  "firstId": "OP-00165"
+                }
+              ],
+              "comparison": {
+                "selectionCount": 1,
+                "tableRows": 2,
+                "selectedTitle": "电商项目 60"
+              }
+            },
+            "filtered": {
+              "count": 94,
+              "ids": [
+                "OP-00104",
+                "OP-00007",
+                "OP-00207",
+                "OP-00019",
+                "OP-00225",
+                "OP-00031",
+                "OP-00134",
+                "OP-00037",
+                "OP-00237",
+                "OP-00049",
+                "OP-00152",
+                "OP-00061",
+                "OP-00164",
+                "OP-00079",
+                "OP-00182",
+                "OP-00091",
+                "OP-00194",
+                "OP-00097",
+                "OP-00006",
+                "OP-00109",
+                "OP-00212",
+                "OP-00121",
+                "OP-00024",
+                "OP-00224",
+                "OP-00127",
+                "OP-00036",
+                "OP-00139",
+                "OP-00151",
+                "OP-00054",
+                "OP-00157"
+              ]
+            }
+          },
+          "coverage": [
+            {
+              "phase": "startup",
+              "scripts": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 10374,
+                  "newlyUsed": 10374
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 10374
+                }
+              ]
+            },
+            {
+              "phase": "stream",
+              "scripts": [
+                {
+                  "name": "assets/detail-959a05f5.js",
+                  "sourceCodeUnits": 3723,
+                  "cumulativeUsed": 1890,
+                  "newlyUsed": 1890
+                },
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 13711,
+                  "newlyUsed": 3337
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/detail-959a05f5.js",
+                  "sourceCodeUnits": 3723,
+                  "used": 1890
+                },
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 13711
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "domContentLoaded": 203.40000000037253,
+            "responseEnd": 29.100000000558794,
+            "transferBytes": 1192
+          },
+          "history": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 1.0727500000000418
+            },
+            {
+              "path": "/market.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.4706250000000409
+            },
+            {
+              "path": "/assets/page-ef70dbb8.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 5676,
+              "elapsedMs": 0.1439579999999978
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1031,
+              "elapsedMs": 0.9093330000000606
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 905,
+              "elapsedMs": 0.4268329999999878
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 616,
+              "elapsedMs": 0.36262500000020736
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 617,
+              "elapsedMs": 0.46629200000006676
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 824,
+              "elapsedMs": 0.4095420000001013
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 846,
+              "elapsedMs": 1.168583000000126
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 746,
+              "elapsedMs": 0.39358400000014626
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 953,
+              "elapsedMs": 0.35291700000016135
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 958,
+              "elapsedMs": 0.4718340000001717
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 955,
+              "elapsedMs": 0.4246250000001055
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 468,
+              "elapsedMs": 0.39162499999997635
+            },
+            {
+              "path": "/assets/detail-959a05f5.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1431,
+              "elapsedMs": 0.13929099999995742
+            }
+          ]
+        },
+        {
+          "schema": 1,
+          "buildId": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020",
+          "variant": "split",
+          "scenario": "stream-small",
+          "sample": 2,
+          "browserVersion": "141.0.7390.37",
+          "durations": {
+            "startup": 252,
+            "stream": 1273
+          },
+          "resources": [
+            {
+              "name": "market.css",
+              "kind": "style",
+              "phase": "startup",
+              "startMs": 30.799999999813735,
+              "durationMs": 33.40000000037253,
+              "transferBytes": 1192,
+              "encodedBytes": 892,
+              "decodedBytes": 2085,
+              "cached": false
+            },
+            {
+              "name": "assets/page-ef70dbb8.js",
+              "kind": "script",
+              "phase": "startup",
+              "startMs": 31.5,
+              "durationMs": 44,
+              "transferBytes": 5976,
+              "encodedBytes": 5676,
+              "decodedBytes": 17523,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 166.1000000005588,
+              "durationMs": 25.59999999962747,
+              "transferBytes": 1331,
+              "encodedBytes": 1031,
+              "decodedBytes": 5860,
+              "cached": false
+            },
+            {
+              "name": "favicon.ico",
+              "kind": "other",
+              "phase": "startup",
+              "startMs": 239.5,
+              "durationMs": 1,
+              "transferBytes": 0,
+              "encodedBytes": 0,
+              "decodedBytes": 0,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 532.5,
+              "durationMs": 29.90000000037253,
+              "transferBytes": 1205,
+              "encodedBytes": 905,
+              "decodedBytes": 5976,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 683.2000000001863,
+              "durationMs": 29.5,
+              "transferBytes": 916,
+              "encodedBytes": 616,
+              "decodedBytes": 3661,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 759.6000000005588,
+              "durationMs": 24.699999999254942,
+              "transferBytes": 917,
+              "encodedBytes": 617,
+              "decodedBytes": 3744,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 890.4000000003725,
+              "durationMs": 25.799999999813735,
+              "transferBytes": 1124,
+              "encodedBytes": 824,
+              "decodedBytes": 5772,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 950.9000000003725,
+              "durationMs": 25.399999999441206,
+              "transferBytes": 1146,
+              "encodedBytes": 846,
+              "decodedBytes": 5971,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 1070.2000000001863,
+              "durationMs": 25.799999999813735,
+              "transferBytes": 1046,
+              "encodedBytes": 746,
+              "decodedBytes": 5011,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 1127.4000000003725,
+              "durationMs": 23.799999999813735,
+              "transferBytes": 1253,
+              "encodedBytes": 953,
+              "decodedBytes": 5874,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 1220.1000000005588,
+              "durationMs": 25.09999999962747,
+              "transferBytes": 1258,
+              "encodedBytes": 958,
+              "decodedBytes": 5845,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 1314.1000000005588,
+              "durationMs": 24.299999999813735,
+              "transferBytes": 1255,
+              "encodedBytes": 955,
+              "decodedBytes": 5787,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 1427.6000000005588,
+              "durationMs": 29.799999999813735,
+              "transferBytes": 768,
+              "encodedBytes": 468,
+              "decodedBytes": 1015,
+              "cached": false
+            },
+            {
+              "name": "assets/detail-959a05f5.js",
+              "kind": "script",
+              "phase": "stream",
+              "startMs": 1532.9000000003725,
+              "durationMs": 26.899999999441206,
+              "transferBytes": 1731,
+              "encodedBytes": 1431,
+              "decodedBytes": 3859,
+              "cached": false
+            }
+          ],
+          "grouped": {
+            "startup": {
+              "requests": 4,
+              "scriptDecodedBytes": 17523,
+              "scriptTransferBytes": 5976,
+              "transferBytes": 8499,
+              "dataTransferBytes": 1331,
+              "cacheHits": 0,
+              "scripts": [
+                "assets/page-ef70dbb8.js"
+              ]
+            },
+            "filter": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "stream": {
+              "requests": 11,
+              "scriptDecodedBytes": 3859,
+              "scriptTransferBytes": 1731,
+              "transferBytes": 12619,
+              "dataTransferBytes": 10888,
+              "cacheHits": 0,
+              "scripts": [
+                "assets/detail-959a05f5.js"
+              ]
+            },
+            "detail": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "compare": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            }
+          },
+          "longTasks": {
+            "startup": {
+              "count": 2,
+              "blockingMs": 17,
+              "maxMs": 67
+            },
+            "filter": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "stream": {
+              "count": 1,
+              "blockingMs": 15,
+              "maxMs": 65
+            },
+            "detail": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "compare": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            }
+          },
+          "observed": {
+            "initial": {
+              "count": 218,
+              "ids": [
+                "OP-00240",
+                "OP-00239",
+                "OP-00238",
+                "OP-00237",
+                "OP-00236",
+                "OP-00235",
+                "OP-00234",
+                "OP-00233",
+                "OP-00231",
+                "OP-00230",
+                "OP-00229",
+                "OP-00228",
+                "OP-00227",
+                "OP-00226",
+                "OP-00225",
+                "OP-00224",
+                "OP-00223",
+                "OP-00222",
+                "OP-00220",
+                "OP-00219",
+                "OP-00218",
+                "OP-00217",
+                "OP-00216",
+                "OP-00215",
+                "OP-00214",
+                "OP-00213",
+                "OP-00212",
+                "OP-00211",
+                "OP-00209",
+                "OP-00208"
+              ]
+            },
+            "stream": {
+              "count": 94,
+              "ids": [
+                "OP-00104",
+                "OP-00007",
+                "OP-00207",
+                "OP-00019",
+                "OP-00225",
+                "OP-00031",
+                "OP-00134",
+                "OP-00037",
+                "OP-00237",
+                "OP-00049",
+                "OP-00152",
+                "OP-00061",
+                "OP-00164",
+                "OP-00079",
+                "OP-00182",
+                "OP-00091",
+                "OP-00194",
+                "OP-00097",
+                "OP-00006",
+                "OP-00109",
+                "OP-00212",
+                "OP-00121",
+                "OP-00024",
+                "OP-00224",
+                "OP-00127",
+                "OP-00036",
+                "OP-00139",
+                "OP-00151",
+                "OP-00054",
+                "OP-00157"
+              ],
+              "finalQuery": {
+                "sector": "",
+                "skill": "",
+                "text": "",
+                "sort": "amount",
+                "maxDuration": "15",
+                "availableOnly": true
+              },
+              "finalKey": "|||amount|15|true",
+              "expectedPages": 4,
+              "selectedId": "OP-00240",
+              "selectedTitle": "电商项目 60",
+              "controller": true,
+              "lastLatencyMs": 28.5,
+              "inputCount": 17,
+              "lastInput": {
+                "target": "sector",
+                "value": "",
+                "at": 1126
+              },
+              "commits": [
+                {
+                  "seq": 1,
+                  "source": "startup",
+                  "key": "|||recent||true",
+                  "page": 0,
+                  "pages": 8,
+                  "count": 218,
+                  "startedAt": 165.1000000005588,
+                  "committedAt": 244.90000000037253,
+                  "latencyMs": 79.79999999981374
+                },
+                {
+                  "seq": 2,
+                  "source": "live",
+                  "key": "industry|||recent||true",
+                  "page": 0,
+                  "pages": 2,
+                  "count": 55,
+                  "startedAt": 530.5,
+                  "committedAt": 567.2999999998137,
+                  "latencyMs": 36.799999999813735
+                },
+                {
+                  "seq": 3,
+                  "source": "live",
+                  "key": "industry|||duration|12|true",
+                  "page": 0,
+                  "pages": 1,
+                  "count": 18,
+                  "startedAt": 681.7000000001863,
+                  "committedAt": 717.1000000005588,
+                  "latencyMs": 35.40000000037253
+                },
+                {
+                  "seq": 4,
+                  "source": "live",
+                  "key": "commerce|||duration|12|true",
+                  "page": 0,
+                  "pages": 1,
+                  "count": 19,
+                  "startedAt": 759.4000000003725,
+                  "committedAt": 786.2000000001863,
+                  "latencyMs": 26.799999999813735
+                },
+                {
+                  "seq": 5,
+                  "source": "live",
+                  "key": "commerce|||amount|20|true",
+                  "page": 0,
+                  "pages": 2,
+                  "count": 33,
+                  "startedAt": 889.2999999998137,
+                  "committedAt": 919,
+                  "latencyMs": 29.700000000186265
+                },
+                {
+                  "seq": 6,
+                  "source": "live",
+                  "key": "industry|||amount|20|true",
+                  "page": 0,
+                  "pages": 2,
+                  "count": 33,
+                  "startedAt": 950.7000000001863,
+                  "committedAt": 982.1000000005588,
+                  "latencyMs": 31.40000000037253
+                },
+                {
+                  "seq": 7,
+                  "source": "live",
+                  "key": "industry|||amount|15|true",
+                  "page": 0,
+                  "pages": 1,
+                  "count": 25,
+                  "startedAt": 1070.1000000005588,
+                  "committedAt": 1099.4000000003725,
+                  "latencyMs": 29.299999999813735
+                },
+                {
+                  "seq": 8,
+                  "source": "live",
+                  "key": "|||amount|15|true",
+                  "page": 0,
+                  "pages": 4,
+                  "count": 94,
+                  "startedAt": 1126,
+                  "committedAt": 1154.5,
+                  "latencyMs": 28.5
+                }
+              ],
+              "finalCommit": {
+                "seq": 8,
+                "source": "live",
+                "latencyMs": 28.5
+              },
+              "legacyFilter": null,
+              "pageTurns": [
+                {
+                  "page": 2,
+                  "count": 30,
+                  "firstId": "OP-00066"
+                },
+                {
+                  "page": 3,
+                  "count": 30,
+                  "firstId": "OP-00161"
+                },
+                {
+                  "page": 4,
+                  "count": 4,
+                  "firstId": "OP-00165"
+                }
+              ],
+              "comparison": {
+                "selectionCount": 1,
+                "tableRows": 2,
+                "selectedTitle": "电商项目 60"
+              }
+            },
+            "filtered": {
+              "count": 94,
+              "ids": [
+                "OP-00104",
+                "OP-00007",
+                "OP-00207",
+                "OP-00019",
+                "OP-00225",
+                "OP-00031",
+                "OP-00134",
+                "OP-00037",
+                "OP-00237",
+                "OP-00049",
+                "OP-00152",
+                "OP-00061",
+                "OP-00164",
+                "OP-00079",
+                "OP-00182",
+                "OP-00091",
+                "OP-00194",
+                "OP-00097",
+                "OP-00006",
+                "OP-00109",
+                "OP-00212",
+                "OP-00121",
+                "OP-00024",
+                "OP-00224",
+                "OP-00127",
+                "OP-00036",
+                "OP-00139",
+                "OP-00151",
+                "OP-00054",
+                "OP-00157"
+              ]
+            }
+          },
+          "coverage": [
+            {
+              "phase": "startup",
+              "scripts": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 10374,
+                  "newlyUsed": 10374
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 10374
+                }
+              ]
+            },
+            {
+              "phase": "stream",
+              "scripts": [
+                {
+                  "name": "assets/detail-959a05f5.js",
+                  "sourceCodeUnits": 3723,
+                  "cumulativeUsed": 1890,
+                  "newlyUsed": 1890
+                },
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 13711,
+                  "newlyUsed": 3337
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/detail-959a05f5.js",
+                  "sourceCodeUnits": 3723,
+                  "used": 1890
+                },
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 13711
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "domContentLoaded": 166.79999999981374,
+            "responseEnd": 23.700000000186265,
+            "transferBytes": 1192
+          },
+          "history": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.18362500000012005
+            },
+            {
+              "path": "/market.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.16287499999998545
+            },
+            {
+              "path": "/assets/page-ef70dbb8.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 5676,
+              "elapsedMs": 0.09774999999990541
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1031,
+              "elapsedMs": 0.2673749999999018
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 905,
+              "elapsedMs": 0.8656670000000304
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 616,
+              "elapsedMs": 0.4289170000001832
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 617,
+              "elapsedMs": 0.3314580000001115
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 824,
+              "elapsedMs": 0.3436660000002121
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 846,
+              "elapsedMs": 0.2757080000001224
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 746,
+              "elapsedMs": 0.3975000000000364
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 953,
+              "elapsedMs": 0.34583299999985684
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 958,
+              "elapsedMs": 0.6445830000002388
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 955,
+              "elapsedMs": 0.27624999999989086
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 468,
+              "elapsedMs": 1.7751670000002377
+            },
+            {
+              "path": "/assets/detail-959a05f5.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1431,
+              "elapsedMs": 0.1277500000001055
+            }
+          ]
+        },
+        {
+          "schema": 1,
+          "buildId": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020",
+          "variant": "split",
+          "scenario": "stream-near-limit",
+          "sample": 1,
+          "browserVersion": "141.0.7390.37",
+          "durations": {
+            "startup": 229.69999999925494,
+            "stream": 1111.7000000001863
+          },
+          "resources": [
+            {
+              "name": "market.css",
+              "kind": "style",
+              "phase": "startup",
+              "startMs": 32.19999999925494,
+              "durationMs": 31.700000000186265,
+              "transferBytes": 1192,
+              "encodedBytes": 892,
+              "decodedBytes": 2085,
+              "cached": false
+            },
+            {
+              "name": "assets/page-ef70dbb8.js",
+              "kind": "script",
+              "phase": "startup",
+              "startMs": 32.39999999944121,
+              "durationMs": 42.700000000186265,
+              "transferBytes": 5976,
+              "encodedBytes": 5676,
+              "decodedBytes": 17523,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 156.29999999981374,
+              "durationMs": 25.5,
+              "transferBytes": 1357,
+              "encodedBytes": 1057,
+              "decodedBytes": 5936,
+              "cached": false
+            },
+            {
+              "name": "favicon.ico",
+              "kind": "other",
+              "phase": "startup",
+              "startMs": 219.29999999981374,
+              "durationMs": 0.7999999998137355,
+              "transferBytes": 0,
+              "encodedBytes": 0,
+              "decodedBytes": 0,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 436,
+              "durationMs": 26.699999999254942,
+              "transferBytes": 1219,
+              "encodedBytes": 919,
+              "decodedBytes": 6048,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 553.5999999996275,
+              "durationMs": 26.59999999962747,
+              "transferBytes": 1036,
+              "encodedBytes": 736,
+              "decodedBytes": 6062,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 611,
+              "durationMs": 26.199999999254942,
+              "transferBytes": 1037,
+              "encodedBytes": 737,
+              "decodedBytes": 5855,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 729.1999999992549,
+              "durationMs": 25.600000000558794,
+              "transferBytes": 1212,
+              "encodedBytes": 912,
+              "decodedBytes": 5864,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 786.0999999996275,
+              "durationMs": 24.799999999813735,
+              "transferBytes": 1206,
+              "encodedBytes": 906,
+              "decodedBytes": 6021,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 900.0999999996275,
+              "durationMs": 24.90000000037253,
+              "transferBytes": 1192,
+              "encodedBytes": 892,
+              "decodedBytes": 6027,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 956.1999999992549,
+              "durationMs": 24.5,
+              "transferBytes": 1353,
+              "encodedBytes": 1053,
+              "decodedBytes": 5904,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 1058.8999999994412,
+              "durationMs": 25.200000000186265,
+              "transferBytes": 1355,
+              "encodedBytes": 1055,
+              "decodedBytes": 5923,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 1143.0999999996275,
+              "durationMs": 25.299999999813735,
+              "transferBytes": 1331,
+              "encodedBytes": 1031,
+              "decodedBytes": 5895,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 1245.2999999998137,
+              "durationMs": 26.899999999441206,
+              "transferBytes": 1348,
+              "encodedBytes": 1048,
+              "decodedBytes": 5906,
+              "cached": false
+            },
+            {
+              "name": "assets/detail-959a05f5.js",
+              "kind": "script",
+              "phase": "stream",
+              "startMs": 1350.5,
+              "durationMs": 31,
+              "transferBytes": 1731,
+              "encodedBytes": 1431,
+              "decodedBytes": 3859,
+              "cached": false
+            }
+          ],
+          "grouped": {
+            "startup": {
+              "requests": 4,
+              "scriptDecodedBytes": 17523,
+              "scriptTransferBytes": 5976,
+              "transferBytes": 8525,
+              "dataTransferBytes": 1357,
+              "cacheHits": 0,
+              "scripts": [
+                "assets/page-ef70dbb8.js"
+              ]
+            },
+            "filter": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "stream": {
+              "requests": 11,
+              "scriptDecodedBytes": 3859,
+              "scriptTransferBytes": 1731,
+              "transferBytes": 14020,
+              "dataTransferBytes": 12289,
+              "cacheHits": 0,
+              "scripts": [
+                "assets/detail-959a05f5.js"
+              ]
+            },
+            "detail": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "compare": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            }
+          },
+          "longTasks": {
+            "startup": {
+              "count": 1,
+              "blockingMs": 11,
+              "maxMs": 61
+            },
+            "filter": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "stream": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "detail": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "compare": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            }
+          },
+          "observed": {
+            "initial": {
+              "count": 10909,
+              "ids": [
+                "OP-12000",
+                "OP-11999",
+                "OP-11998",
+                "OP-11997",
+                "OP-11996",
+                "OP-11995",
+                "OP-11994",
+                "OP-11993",
+                "OP-11992",
+                "OP-11990",
+                "OP-11989",
+                "OP-11988",
+                "OP-11987",
+                "OP-11986",
+                "OP-11985",
+                "OP-11984",
+                "OP-11983",
+                "OP-11982",
+                "OP-11981",
+                "OP-11979",
+                "OP-11978",
+                "OP-11977",
+                "OP-11976",
+                "OP-11975",
+                "OP-11974",
+                "OP-11973",
+                "OP-11972",
+                "OP-11971",
+                "OP-11970",
+                "OP-11968"
+              ]
+            },
+            "stream": {
+              "count": 4727,
+              "ids": [
+                "OP-11063",
+                "OP-04347",
+                "OP-02668",
+                "OP-08693",
+                "OP-07014",
+                "OP-01977",
+                "OP-06323",
+                "OP-04644",
+                "OP-10669",
+                "OP-03953",
+                "OP-02274",
+                "OP-08299",
+                "OP-01583",
+                "OP-05929",
+                "OP-11954",
+                "OP-03559",
+                "OP-09584",
+                "OP-07905",
+                "OP-07214",
+                "OP-05535",
+                "OP-11560",
+                "OP-09881",
+                "OP-04844",
+                "OP-03165",
+                "OP-09190",
+                "OP-07511",
+                "OP-02474",
+                "OP-00795",
+                "OP-11857",
+                "OP-06820"
+              ],
+              "finalQuery": {
+                "sector": "",
+                "skill": "",
+                "text": "",
+                "sort": "amount",
+                "maxDuration": "15",
+                "availableOnly": true
+              },
+              "finalKey": "|||amount|15|true",
+              "expectedPages": 158,
+              "selectedId": "OP-12000",
+              "selectedTitle": "电商项目 3000",
+              "controller": true,
+              "lastLatencyMs": 28.6,
+              "inputCount": 17,
+              "lastInput": {
+                "target": "sector",
+                "value": "",
+                "at": 954.6999999992549
+              },
+              "commits": [
+                {
+                  "seq": 1,
+                  "source": "startup",
+                  "key": "|||recent||true",
+                  "page": 0,
+                  "pages": 364,
+                  "count": 10909,
+                  "startedAt": 155,
+                  "committedAt": 224,
+                  "latencyMs": 69
+                },
+                {
+                  "seq": 2,
+                  "source": "live",
+                  "key": "industry|||recent||true",
+                  "page": 0,
+                  "pages": 91,
+                  "count": 2727,
+                  "startedAt": 435.5,
+                  "committedAt": 466.19999999925494,
+                  "latencyMs": 30.699999999254942
+                },
+                {
+                  "seq": 3,
+                  "source": "live",
+                  "key": "industry|||duration|12|true",
+                  "page": 0,
+                  "pages": 31,
+                  "count": 909,
+                  "startedAt": 553.5,
+                  "committedAt": 582.3999999994412,
+                  "latencyMs": 28.899999999441206
+                },
+                {
+                  "seq": 4,
+                  "source": "live",
+                  "key": "commerce|||duration|12|true",
+                  "page": 0,
+                  "pages": 31,
+                  "count": 909,
+                  "startedAt": 610.3999999994412,
+                  "committedAt": 639.5,
+                  "latencyMs": 29.100000000558794
+                },
+                {
+                  "seq": 5,
+                  "source": "live",
+                  "key": "commerce|||amount|20|true",
+                  "page": 0,
+                  "pages": 55,
+                  "count": 1636,
+                  "startedAt": 728.5999999996275,
+                  "committedAt": 757.0999999996275,
+                  "latencyMs": 28.5
+                },
+                {
+                  "seq": 6,
+                  "source": "live",
+                  "key": "industry|||amount|20|true",
+                  "page": 0,
+                  "pages": 55,
+                  "count": 1636,
+                  "startedAt": 784.7999999998137,
+                  "committedAt": 813.1999999992549,
+                  "latencyMs": 28.399999999441206
+                },
+                {
+                  "seq": 7,
+                  "source": "live",
+                  "key": "industry|||amount|15|true",
+                  "page": 0,
+                  "pages": 43,
+                  "count": 1272,
+                  "startedAt": 899.5999999996275,
+                  "committedAt": 926.5999999996275,
+                  "latencyMs": 27
+                },
+                {
+                  "seq": 8,
+                  "source": "live",
+                  "key": "|||amount|15|true",
+                  "page": 0,
+                  "pages": 158,
+                  "count": 4727,
+                  "startedAt": 954.7999999998137,
+                  "committedAt": 983.2999999998137,
+                  "latencyMs": 28.5
+                }
+              ],
+              "finalCommit": {
+                "seq": 8,
+                "source": "live",
+                "latencyMs": 28.5
+              },
+              "legacyFilter": null,
+              "pageTurns": [
+                {
+                  "page": 2,
+                  "count": 30,
+                  "firstId": "OP-05141"
+                },
+                {
+                  "page": 3,
+                  "count": 30,
+                  "firstId": "OP-09293"
+                },
+                {
+                  "page": 4,
+                  "count": 30,
+                  "firstId": "OP-11766"
+                }
+              ],
+              "comparison": {
+                "selectionCount": 1,
+                "tableRows": 2,
+                "selectedTitle": "电商项目 3000"
+              }
+            },
+            "filtered": {
+              "count": 4727,
+              "ids": [
+                "OP-11063",
+                "OP-04347",
+                "OP-02668",
+                "OP-08693",
+                "OP-07014",
+                "OP-01977",
+                "OP-06323",
+                "OP-04644",
+                "OP-10669",
+                "OP-03953",
+                "OP-02274",
+                "OP-08299",
+                "OP-01583",
+                "OP-05929",
+                "OP-11954",
+                "OP-03559",
+                "OP-09584",
+                "OP-07905",
+                "OP-07214",
+                "OP-05535",
+                "OP-11560",
+                "OP-09881",
+                "OP-04844",
+                "OP-03165",
+                "OP-09190",
+                "OP-07511",
+                "OP-02474",
+                "OP-00795",
+                "OP-11857",
+                "OP-06820"
+              ]
+            }
+          },
+          "coverage": [
+            {
+              "phase": "startup",
+              "scripts": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 10374,
+                  "newlyUsed": 10374
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 10374
+                }
+              ]
+            },
+            {
+              "phase": "stream",
+              "scripts": [
+                {
+                  "name": "assets/detail-959a05f5.js",
+                  "sourceCodeUnits": 3723,
+                  "cumulativeUsed": 1890,
+                  "newlyUsed": 1890
+                },
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 13711,
+                  "newlyUsed": 3337
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/detail-959a05f5.js",
+                  "sourceCodeUnits": 3723,
+                  "used": 1890
+                },
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 13711
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "domContentLoaded": 157.69999999925494,
+            "responseEnd": 25.799999999813735,
+            "transferBytes": 1192
+          },
+          "history": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.11383400000022448
+            },
+            {
+              "path": "/market.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.11816700000008495
+            },
+            {
+              "path": "/assets/page-ef70dbb8.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 5676,
+              "elapsedMs": 0.1475420000001577
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1057,
+              "elapsedMs": 1.894416999999521
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 919,
+              "elapsedMs": 0.5202919999992446
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 736,
+              "elapsedMs": 0.8577919999997903
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 737,
+              "elapsedMs": 0.5106249999998909
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 912,
+              "elapsedMs": 0.6342080000003989
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 906,
+              "elapsedMs": 0.5949999999993452
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.5816249999998035
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1053,
+              "elapsedMs": 1.177625000000262
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1055,
+              "elapsedMs": 1.1547499999996944
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1031,
+              "elapsedMs": 1.1139169999996739
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1048,
+              "elapsedMs": 1.404207999999926
+            },
+            {
+              "path": "/assets/detail-959a05f5.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1431,
+              "elapsedMs": 0.18816599999991013
+            }
+          ]
+        },
+        {
+          "schema": 1,
+          "buildId": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020",
+          "variant": "split",
+          "scenario": "stream-near-limit",
+          "sample": 2,
+          "browserVersion": "141.0.7390.37",
+          "durations": {
+            "startup": 314.69999999925494,
+            "stream": 1077.199999999255
+          },
+          "resources": [
+            {
+              "name": "market.css",
+              "kind": "style",
+              "phase": "startup",
+              "startMs": 31.699999999254942,
+              "durationMs": 32.200000000186265,
+              "transferBytes": 1192,
+              "encodedBytes": 892,
+              "decodedBytes": 2085,
+              "cached": false
+            },
+            {
+              "name": "assets/page-ef70dbb8.js",
+              "kind": "script",
+              "phase": "startup",
+              "startMs": 32.5,
+              "durationMs": 42.299999999813735,
+              "transferBytes": 5976,
+              "encodedBytes": 5676,
+              "decodedBytes": 17523,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 228.59999999962747,
+              "durationMs": 27,
+              "transferBytes": 1357,
+              "encodedBytes": 1057,
+              "decodedBytes": 5936,
+              "cached": false
+            },
+            {
+              "name": "favicon.ico",
+              "kind": "other",
+              "phase": "startup",
+              "startMs": 300.5,
+              "durationMs": 0.599999999627471,
+              "transferBytes": 0,
+              "encodedBytes": 0,
+              "decodedBytes": 0,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 492.79999999981374,
+              "durationMs": 24.799999999813735,
+              "transferBytes": 1219,
+              "encodedBytes": 919,
+              "decodedBytes": 6048,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 609.6999999992549,
+              "durationMs": 25.100000000558794,
+              "transferBytes": 1036,
+              "encodedBytes": 736,
+              "decodedBytes": 6062,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 668.8999999994412,
+              "durationMs": 26.799999999813735,
+              "transferBytes": 1037,
+              "encodedBytes": 737,
+              "decodedBytes": 5855,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 792.6999999992549,
+              "durationMs": 27.200000000186265,
+              "transferBytes": 1212,
+              "encodedBytes": 912,
+              "decodedBytes": 5864,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 854.2999999998137,
+              "durationMs": 26.09999999962747,
+              "transferBytes": 1206,
+              "encodedBytes": 906,
+              "decodedBytes": 6021,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 968.5,
+              "durationMs": 23.899999999441206,
+              "transferBytes": 1192,
+              "encodedBytes": 892,
+              "decodedBytes": 6027,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 1025.0999999996275,
+              "durationMs": 25.09999999962747,
+              "transferBytes": 1353,
+              "encodedBytes": 1053,
+              "decodedBytes": 5904,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 1139.699999999255,
+              "durationMs": 25.800000000745058,
+              "transferBytes": 1355,
+              "encodedBytes": 1055,
+              "decodedBytes": 5923,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 1218.7999999998137,
+              "durationMs": 23.700000000186265,
+              "transferBytes": 1331,
+              "encodedBytes": 1031,
+              "decodedBytes": 5895,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "stream",
+              "startMs": 1301.7999999998137,
+              "durationMs": 24,
+              "transferBytes": 1348,
+              "encodedBytes": 1048,
+              "decodedBytes": 5906,
+              "cached": false
+            },
+            {
+              "name": "assets/detail-959a05f5.js",
+              "kind": "script",
+              "phase": "stream",
+              "startMs": 1387.0999999996275,
+              "durationMs": 30.59999999962747,
+              "transferBytes": 1731,
+              "encodedBytes": 1431,
+              "decodedBytes": 3859,
+              "cached": false
+            }
+          ],
+          "grouped": {
+            "startup": {
+              "requests": 4,
+              "scriptDecodedBytes": 17523,
+              "scriptTransferBytes": 5976,
+              "transferBytes": 8525,
+              "dataTransferBytes": 1357,
+              "cacheHits": 0,
+              "scripts": [
+                "assets/page-ef70dbb8.js"
+              ]
+            },
+            "filter": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "stream": {
+              "requests": 11,
+              "scriptDecodedBytes": 3859,
+              "scriptTransferBytes": 1731,
+              "transferBytes": 14020,
+              "dataTransferBytes": 12289,
+              "cacheHits": 0,
+              "scripts": [
+                "assets/detail-959a05f5.js"
+              ]
+            },
+            "detail": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "compare": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            }
+          },
+          "longTasks": {
+            "startup": {
+              "count": 2,
+              "blockingMs": 49,
+              "maxMs": 80
+            },
+            "filter": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "stream": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "detail": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "compare": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            }
+          },
+          "observed": {
+            "initial": {
+              "count": 10909,
+              "ids": [
+                "OP-12000",
+                "OP-11999",
+                "OP-11998",
+                "OP-11997",
+                "OP-11996",
+                "OP-11995",
+                "OP-11994",
+                "OP-11993",
+                "OP-11992",
+                "OP-11990",
+                "OP-11989",
+                "OP-11988",
+                "OP-11987",
+                "OP-11986",
+                "OP-11985",
+                "OP-11984",
+                "OP-11983",
+                "OP-11982",
+                "OP-11981",
+                "OP-11979",
+                "OP-11978",
+                "OP-11977",
+                "OP-11976",
+                "OP-11975",
+                "OP-11974",
+                "OP-11973",
+                "OP-11972",
+                "OP-11971",
+                "OP-11970",
+                "OP-11968"
+              ]
+            },
+            "stream": {
+              "count": 4727,
+              "ids": [
+                "OP-11063",
+                "OP-04347",
+                "OP-02668",
+                "OP-08693",
+                "OP-07014",
+                "OP-01977",
+                "OP-06323",
+                "OP-04644",
+                "OP-10669",
+                "OP-03953",
+                "OP-02274",
+                "OP-08299",
+                "OP-01583",
+                "OP-05929",
+                "OP-11954",
+                "OP-03559",
+                "OP-09584",
+                "OP-07905",
+                "OP-07214",
+                "OP-05535",
+                "OP-11560",
+                "OP-09881",
+                "OP-04844",
+                "OP-03165",
+                "OP-09190",
+                "OP-07511",
+                "OP-02474",
+                "OP-00795",
+                "OP-11857",
+                "OP-06820"
+              ],
+              "finalQuery": {
+                "sector": "",
+                "skill": "",
+                "text": "",
+                "sort": "amount",
+                "maxDuration": "15",
+                "availableOnly": true
+              },
+              "finalKey": "|||amount|15|true",
+              "expectedPages": 158,
+              "selectedId": "OP-12000",
+              "selectedTitle": "电商项目 3000",
+              "controller": true,
+              "lastLatencyMs": 29.5,
+              "inputCount": 17,
+              "lastInput": {
+                "target": "sector",
+                "value": "",
+                "at": 1023.5
+              },
+              "commits": [
+                {
+                  "seq": 1,
+                  "source": "startup",
+                  "key": "|||recent||true",
+                  "page": 0,
+                  "pages": 364,
+                  "count": 10909,
+                  "startedAt": 225.29999999981374,
+                  "committedAt": 307,
+                  "latencyMs": 81.70000000018626
+                },
+                {
+                  "seq": 2,
+                  "source": "live",
+                  "key": "industry|||recent||true",
+                  "page": 0,
+                  "pages": 91,
+                  "count": 2727,
+                  "startedAt": 491.69999999925494,
+                  "committedAt": 520.6999999992549,
+                  "latencyMs": 29
+                },
+                {
+                  "seq": 3,
+                  "source": "live",
+                  "key": "industry|||duration|12|true",
+                  "page": 0,
+                  "pages": 31,
+                  "count": 909,
+                  "startedAt": 608.5999999996275,
+                  "committedAt": 638.1999999992549,
+                  "latencyMs": 29.59999999962747
+                },
+                {
+                  "seq": 4,
+                  "source": "live",
+                  "key": "commerce|||duration|12|true",
+                  "page": 0,
+                  "pages": 31,
+                  "count": 909,
+                  "startedAt": 667.3999999994412,
+                  "committedAt": 698.5,
+                  "latencyMs": 31.100000000558794
+                },
+                {
+                  "seq": 5,
+                  "source": "live",
+                  "key": "commerce|||amount|20|true",
+                  "page": 0,
+                  "pages": 55,
+                  "count": 1636,
+                  "startedAt": 791.3999999994412,
+                  "committedAt": 822.5,
+                  "latencyMs": 31.100000000558794
+                },
+                {
+                  "seq": 6,
+                  "source": "live",
+                  "key": "industry|||amount|20|true",
+                  "page": 0,
+                  "pages": 55,
+                  "count": 1636,
+                  "startedAt": 853,
+                  "committedAt": 884,
+                  "latencyMs": 31
+                },
+                {
+                  "seq": 7,
+                  "source": "live",
+                  "key": "industry|||amount|15|true",
+                  "page": 0,
+                  "pages": 43,
+                  "count": 1272,
+                  "startedAt": 967.3999999994412,
+                  "committedAt": 995.1999999992549,
+                  "latencyMs": 27.799999999813735
+                },
+                {
+                  "seq": 8,
+                  "source": "live",
+                  "key": "|||amount|15|true",
+                  "page": 0,
+                  "pages": 158,
+                  "count": 4727,
+                  "startedAt": 1023.5,
+                  "committedAt": 1053,
+                  "latencyMs": 29.5
+                }
+              ],
+              "finalCommit": {
+                "seq": 8,
+                "source": "live",
+                "latencyMs": 29.5
+              },
+              "legacyFilter": null,
+              "pageTurns": [
+                {
+                  "page": 2,
+                  "count": 30,
+                  "firstId": "OP-05141"
+                },
+                {
+                  "page": 3,
+                  "count": 30,
+                  "firstId": "OP-09293"
+                },
+                {
+                  "page": 4,
+                  "count": 30,
+                  "firstId": "OP-11766"
+                }
+              ],
+              "comparison": {
+                "selectionCount": 1,
+                "tableRows": 2,
+                "selectedTitle": "电商项目 3000"
+              }
+            },
+            "filtered": {
+              "count": 4727,
+              "ids": [
+                "OP-11063",
+                "OP-04347",
+                "OP-02668",
+                "OP-08693",
+                "OP-07014",
+                "OP-01977",
+                "OP-06323",
+                "OP-04644",
+                "OP-10669",
+                "OP-03953",
+                "OP-02274",
+                "OP-08299",
+                "OP-01583",
+                "OP-05929",
+                "OP-11954",
+                "OP-03559",
+                "OP-09584",
+                "OP-07905",
+                "OP-07214",
+                "OP-05535",
+                "OP-11560",
+                "OP-09881",
+                "OP-04844",
+                "OP-03165",
+                "OP-09190",
+                "OP-07511",
+                "OP-02474",
+                "OP-00795",
+                "OP-11857",
+                "OP-06820"
+              ]
+            }
+          },
+          "coverage": [
+            {
+              "phase": "startup",
+              "scripts": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 10374,
+                  "newlyUsed": 10374
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 10374
+                }
+              ]
+            },
+            {
+              "phase": "stream",
+              "scripts": [
+                {
+                  "name": "assets/detail-959a05f5.js",
+                  "sourceCodeUnits": 3723,
+                  "cumulativeUsed": 1890,
+                  "newlyUsed": 1890
+                },
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 13711,
+                  "newlyUsed": 3337
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/detail-959a05f5.js",
+                  "sourceCodeUnits": 3723,
+                  "used": 1890
+                },
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 13711
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "domContentLoaded": 229.5,
+            "responseEnd": 25.399999999441206,
+            "transferBytes": 1192
+          },
+          "history": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.11370799999986048
+            },
+            {
+              "path": "/market.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.10104200000023411
+            },
+            {
+              "path": "/assets/page-ef70dbb8.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 5676,
+              "elapsedMs": 0.06062500000007276
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1057,
+              "elapsedMs": 1.3042500000001382
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 919,
+              "elapsedMs": 0.5657499999997526
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 736,
+              "elapsedMs": 1.0095000000001164
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 737,
+              "elapsedMs": 0.638332999999875
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 912,
+              "elapsedMs": 0.7454999999999927
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 906,
+              "elapsedMs": 0.5987920000006852
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.5260830000006536
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1053,
+              "elapsedMs": 1.2936250000002474
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1055,
+              "elapsedMs": 1.2004579999993439
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1031,
+              "elapsedMs": 1.1370409999999538
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1048,
+              "elapsedMs": 1.1197080000001733
+            },
+            {
+              "path": "/assets/detail-959a05f5.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1431,
+              "elapsedMs": 0.11904099999992468
+            }
+          ]
+        },
+        {
+          "schema": 1,
+          "buildId": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020",
+          "variant": "split",
+          "scenario": "first-screen-10k",
+          "sample": 1,
+          "browserVersion": "141.0.7390.37",
+          "durations": {
+            "startup": 238,
+            "filter": 30.700000000186265
+          },
+          "resources": [
+            {
+              "name": "market.css",
+              "kind": "style",
+              "phase": "startup",
+              "startMs": 32.09999999962747,
+              "durationMs": 34,
+              "transferBytes": 1192,
+              "encodedBytes": 892,
+              "decodedBytes": 2085,
+              "cached": false
+            },
+            {
+              "name": "assets/page-ef70dbb8.js",
+              "kind": "script",
+              "phase": "startup",
+              "startMs": 32.299999999813735,
+              "durationMs": 45.40000000037253,
+              "transferBytes": 5976,
+              "encodedBytes": 5676,
+              "decodedBytes": 17523,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 164.29999999981374,
+              "durationMs": 27.100000000558794,
+              "transferBytes": 1352,
+              "encodedBytes": 1052,
+              "decodedBytes": 5927,
+              "cached": false
+            },
+            {
+              "name": "favicon.ico",
+              "kind": "other",
+              "phase": "startup",
+              "startMs": 225.90000000037253,
+              "durationMs": 0.5,
+              "transferBytes": 0,
+              "encodedBytes": 0,
+              "decodedBytes": 0,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 367.20000000018626,
+              "durationMs": 24.799999999813735,
+              "transferBytes": 1352,
+              "encodedBytes": 1052,
+              "decodedBytes": 5927,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "filter",
+              "startMs": 420.79999999981374,
+              "durationMs": 24.700000000186265,
+              "transferBytes": 1352,
+              "encodedBytes": 1052,
+              "decodedBytes": 5927,
+              "cached": false
+            }
+          ],
+          "grouped": {
+            "startup": {
+              "requests": 5,
+              "scriptDecodedBytes": 17523,
+              "scriptTransferBytes": 5976,
+              "transferBytes": 9872,
+              "dataTransferBytes": 2704,
+              "cacheHits": 0,
+              "scripts": [
+                "assets/page-ef70dbb8.js"
+              ]
+            },
+            "filter": {
+              "requests": 1,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 1352,
+              "dataTransferBytes": 1352,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "stream": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "detail": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "compare": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            }
+          },
+          "longTasks": {
+            "startup": {
+              "count": 1,
+              "blockingMs": 17,
+              "maxMs": 67
+            },
+            "filter": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "stream": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "detail": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "compare": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            }
+          },
+          "observed": {
+            "initial": {
+              "count": 9090,
+              "ids": [
+                "OP-09999",
+                "OP-09998",
+                "OP-09997",
+                "OP-09996",
+                "OP-09995",
+                "OP-09994",
+                "OP-09993",
+                "OP-09992",
+                "OP-09991",
+                "OP-09990",
+                "OP-09988",
+                "OP-09987",
+                "OP-09986",
+                "OP-09985",
+                "OP-09984",
+                "OP-09983",
+                "OP-09982",
+                "OP-09981",
+                "OP-09980",
+                "OP-09979",
+                "OP-09977",
+                "OP-09976",
+                "OP-09975",
+                "OP-09974",
+                "OP-09973",
+                "OP-09972",
+                "OP-09971",
+                "OP-09970",
+                "OP-09969",
+                "OP-09968"
+              ]
+            },
+            "filtered": {
+              "count": 9090,
+              "ids": [
+                "OP-09999",
+                "OP-09998",
+                "OP-09997",
+                "OP-09996",
+                "OP-09995",
+                "OP-09994",
+                "OP-09993",
+                "OP-09992",
+                "OP-09991",
+                "OP-09990",
+                "OP-09988",
+                "OP-09987",
+                "OP-09986",
+                "OP-09985",
+                "OP-09984",
+                "OP-09983",
+                "OP-09982",
+                "OP-09981",
+                "OP-09980",
+                "OP-09979",
+                "OP-09977",
+                "OP-09976",
+                "OP-09975",
+                "OP-09974",
+                "OP-09973",
+                "OP-09972",
+                "OP-09971",
+                "OP-09970",
+                "OP-09969",
+                "OP-09968"
+              ]
+            }
+          },
+          "coverage": [
+            {
+              "phase": "startup",
+              "scripts": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 10374,
+                  "newlyUsed": 10374
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 10374
+                }
+              ]
+            },
+            {
+              "phase": "filter",
+              "scripts": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 11513,
+                  "newlyUsed": 1139
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 11513
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "domContentLoaded": 164.5,
+            "responseEnd": 25.5,
+            "transferBytes": 1192
+          },
+          "history": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.2046250000003056
+            },
+            {
+              "path": "/market.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.09437499999967258
+            },
+            {
+              "path": "/assets/page-ef70dbb8.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 5676,
+              "elapsedMs": 0.05516699999952834
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1052,
+              "elapsedMs": 0.642666000000645
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1052,
+              "elapsedMs": 0.6439160000008997
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1052,
+              "elapsedMs": 0.5540829999999914
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "comparison": null,
+  "passed": true
+}

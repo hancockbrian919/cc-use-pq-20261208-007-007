@@ -1,5 +1,5 @@
 const allowedSectors = new Set(['culture', 'industry', 'commerce', 'public']);
-const allowedActions = new Set(['filter', 'detail', 'compare']);
+const allowedActions = new Set(['filter', 'stream', 'detail', 'compare']);
 
 function number(value, min, max, field, integer = true) {
   if (!(typeof value === 'number' && Number.isFinite(value) &&
@@ -21,7 +21,7 @@ export function validateScenario(value) {
       value.actions.some(action => !allowedActions.has(action))) {
     throw new Error('invalid scenario actions');
   }
-  if (value.actions[0] !== 'filter') {
+  if (value.actions[0] !== 'filter' && value.actions[0] !== 'stream') {
     throw new Error('scenario needs a filter phase first');
   }
   return Object.freeze({
@@ -38,6 +38,9 @@ export function validateScenario(value) {
     },
     samples: number(value.samples ?? 1, 1, 5, 'samples'),
     detailDelayMs: number(value.detailDelayMs ?? 0, 0, 3000, 'detailDelayMs'),
+    debounceMs: number(value.debounceMs ?? 90, 0, 1000, 'debounceMs'),
+    streamGapMs: number(value.streamGapMs ?? 50, 0, 2000, 'streamGapMs'),
+    streamPageTurns: number(value.streamPageTurns ?? 3, 0, 10, 'streamPageTurns'),
   });
 }
 

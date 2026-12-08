@@ -1,0 +1,3526 @@
+{
+  "schema": 1,
+  "createdAt": "2026-12-08T13:28:31.641Z",
+  "results": [
+    {
+      "build": {
+        "id": "a8d1a1c4789a5432cd5ef28eb6dfb299cc085e77c25b63f1d329f5d270be03f5",
+        "variant": "single",
+        "initialBytes": 21452,
+        "initialGzipBytes": 6763,
+        "lazyBytes": 0,
+        "totalScriptBytes": 21452,
+        "initialScripts": [
+          "assets/page-399c6390.js"
+        ],
+        "lazyScripts": []
+      },
+      "budgets": {
+        "initialGzipBytes": 16000,
+        "totalScriptBytes": 60000,
+        "startupMs": 5500,
+        "filterMs": 700,
+        "streamMs": 4000,
+        "streamLastMs": 600,
+        "detailMs": 3000,
+        "compareMs": 1200,
+        "startupTransferBytes": 700000,
+        "blockingMs": 700
+      },
+      "assetChecks": [
+        {
+          "metric": "initialGzipBytes",
+          "unit": "bytes",
+          "actual": 6763,
+          "limit": 16000,
+          "passed": true,
+          "excess": 0
+        },
+        {
+          "metric": "totalScriptBytes",
+          "unit": "bytes",
+          "actual": 21452,
+          "limit": 60000,
+          "passed": true,
+          "excess": 0
+        }
+      ],
+      "scenarios": [
+        {
+          "scenario": {
+            "name": "desk-browse",
+            "orderCount": 240,
+            "sector": "culture",
+            "actions": [
+              "filter",
+              "detail",
+              "compare"
+            ],
+            "latencyMs": 20,
+            "bandwidthKbps": 10000,
+            "cpuRate": 1,
+            "viewport": {
+              "width": 1024,
+              "height": 768
+            },
+            "samples": 2,
+            "detailDelayMs": 0,
+            "debounceMs": 90,
+            "streamGapMs": 50,
+            "streamPageTurns": 3
+          },
+          "browserVersion": "141.0.7390.37",
+          "metrics": {
+            "startupMs": {
+              "count": 2,
+              "min": 100.59999999962747,
+              "median": 100.59999999962747,
+              "p90": 113.90000000037253,
+              "max": 113.90000000037253
+            },
+            "filterMs": {
+              "count": 2,
+              "min": 27.09999999962747,
+              "median": 27.09999999962747,
+              "p90": 27.799999999813735,
+              "max": 27.799999999813735
+            },
+            "detailMs": {
+              "count": 2,
+              "min": 27.299999999813735,
+              "median": 27.299999999813735,
+              "p90": 27.899999999441206,
+              "max": 27.899999999441206
+            },
+            "compareMs": {
+              "count": 2,
+              "min": 0.20000000018626451,
+              "median": 0.20000000018626451,
+              "p90": 0.2999999998137355,
+              "max": 0.2999999998137355
+            },
+            "startupTransferBytes": {
+              "count": 2,
+              "min": 11972,
+              "median": 11972,
+              "p90": 11972,
+              "max": 11972
+            },
+            "blockingMs": {
+              "count": 2,
+              "min": 0,
+              "median": 0,
+              "p90": 0,
+              "max": 0
+            }
+          },
+          "checks": [
+            {
+              "metric": "startupMs",
+              "unit": "ms",
+              "actual": 113.90000000037253,
+              "limit": 5500,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "filterMs",
+              "unit": "ms",
+              "actual": 27.799999999813735,
+              "limit": 700,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "detailMs",
+              "unit": "ms",
+              "actual": 27.899999999441206,
+              "limit": 3000,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "compareMs",
+              "unit": "ms",
+              "actual": 0.2999999998137355,
+              "limit": 1200,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "startupTransferBytes",
+              "unit": "bytes",
+              "actual": 11972,
+              "limit": 700000,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "blockingMs",
+              "unit": "ms",
+              "actual": 0,
+              "limit": 700,
+              "passed": true,
+              "excess": 0
+            }
+          ],
+          "passed": true
+        },
+        {
+          "scenario": {
+            "name": "mobile-filter",
+            "orderCount": 1200,
+            "sector": "industry",
+            "actions": [
+              "filter"
+            ],
+            "latencyMs": 90,
+            "bandwidthKbps": 1800,
+            "cpuRate": 3,
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "samples": 2,
+            "detailDelayMs": 0,
+            "debounceMs": 90,
+            "streamGapMs": 50,
+            "streamPageTurns": 3
+          },
+          "browserVersion": "141.0.7390.37",
+          "metrics": {
+            "startupMs": {
+              "count": 2,
+              "min": 355.6000000005588,
+              "median": 355.6000000005588,
+              "p90": 358.80000000074506,
+              "max": 358.80000000074506
+            },
+            "filterMs": {
+              "count": 2,
+              "min": 98.59999999962747,
+              "median": 98.59999999962747,
+              "p90": 102.59999999962747,
+              "max": 102.59999999962747
+            },
+            "startupTransferBytes": {
+              "count": 2,
+              "min": 10799,
+              "median": 10799,
+              "p90": 10799,
+              "max": 10799
+            },
+            "blockingMs": {
+              "count": 2,
+              "min": 0,
+              "median": 0,
+              "p90": 0,
+              "max": 0
+            }
+          },
+          "checks": [
+            {
+              "metric": "startupMs",
+              "unit": "ms",
+              "actual": 358.80000000074506,
+              "limit": 5500,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "filterMs",
+              "unit": "ms",
+              "actual": 102.59999999962747,
+              "limit": 700,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "startupTransferBytes",
+              "unit": "bytes",
+              "actual": 10799,
+              "limit": 700000,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "blockingMs",
+              "unit": "ms",
+              "actual": 0,
+              "limit": 700,
+              "passed": true,
+              "excess": 0
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "build": {
+        "id": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020",
+        "variant": "split",
+        "initialBytes": 17523,
+        "initialGzipBytes": 5676,
+        "lazyBytes": 3859,
+        "totalScriptBytes": 21382,
+        "initialScripts": [
+          "assets/page-ef70dbb8.js"
+        ],
+        "lazyScripts": [
+          "assets/detail-959a05f5.js"
+        ]
+      },
+      "budgets": {
+        "initialGzipBytes": 16000,
+        "totalScriptBytes": 60000,
+        "startupMs": 5500,
+        "filterMs": 700,
+        "streamMs": 4000,
+        "streamLastMs": 600,
+        "detailMs": 3000,
+        "compareMs": 1200,
+        "startupTransferBytes": 700000,
+        "blockingMs": 700
+      },
+      "assetChecks": [
+        {
+          "metric": "initialGzipBytes",
+          "unit": "bytes",
+          "actual": 5676,
+          "limit": 16000,
+          "passed": true,
+          "excess": 0
+        },
+        {
+          "metric": "totalScriptBytes",
+          "unit": "bytes",
+          "actual": 21382,
+          "limit": 60000,
+          "passed": true,
+          "excess": 0
+        }
+      ],
+      "scenarios": [
+        {
+          "scenario": {
+            "name": "desk-browse",
+            "orderCount": 240,
+            "sector": "culture",
+            "actions": [
+              "filter",
+              "detail",
+              "compare"
+            ],
+            "latencyMs": 20,
+            "bandwidthKbps": 10000,
+            "cpuRate": 1,
+            "viewport": {
+              "width": 1024,
+              "height": 768
+            },
+            "samples": 2,
+            "detailDelayMs": 0,
+            "debounceMs": 90,
+            "streamGapMs": 50,
+            "streamPageTurns": 3
+          },
+          "browserVersion": "141.0.7390.37",
+          "metrics": {
+            "startupMs": {
+              "count": 2,
+              "min": 94.90000000037253,
+              "median": 94.90000000037253,
+              "p90": 116.6000000005588,
+              "max": 116.6000000005588
+            },
+            "filterMs": {
+              "count": 2,
+              "min": 26.299999999813735,
+              "median": 26.299999999813735,
+              "p90": 29.700000000186265,
+              "max": 29.700000000186265
+            },
+            "detailMs": {
+              "count": 2,
+              "min": 29.5,
+              "median": 29.5,
+              "p90": 29.699999999254942,
+              "max": 29.699999999254942
+            },
+            "compareMs": {
+              "count": 2,
+              "min": 13.599999999627471,
+              "median": 13.599999999627471,
+              "p90": 17.90000000037253,
+              "max": 17.90000000037253
+            },
+            "startupTransferBytes": {
+              "count": 2,
+              "min": 10882,
+              "median": 10882,
+              "p90": 10882,
+              "max": 10882
+            },
+            "blockingMs": {
+              "count": 2,
+              "min": 0,
+              "median": 0,
+              "p90": 0,
+              "max": 0
+            }
+          },
+          "checks": [
+            {
+              "metric": "startupMs",
+              "unit": "ms",
+              "actual": 116.6000000005588,
+              "limit": 5500,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "filterMs",
+              "unit": "ms",
+              "actual": 29.700000000186265,
+              "limit": 700,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "detailMs",
+              "unit": "ms",
+              "actual": 29.699999999254942,
+              "limit": 3000,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "compareMs",
+              "unit": "ms",
+              "actual": 17.90000000037253,
+              "limit": 1200,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "startupTransferBytes",
+              "unit": "bytes",
+              "actual": 10882,
+              "limit": 700000,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "blockingMs",
+              "unit": "ms",
+              "actual": 0,
+              "limit": 700,
+              "passed": true,
+              "excess": 0
+            }
+          ],
+          "passed": true
+        },
+        {
+          "scenario": {
+            "name": "mobile-filter",
+            "orderCount": 1200,
+            "sector": "industry",
+            "actions": [
+              "filter"
+            ],
+            "latencyMs": 90,
+            "bandwidthKbps": 1800,
+            "cpuRate": 3,
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "samples": 2,
+            "detailDelayMs": 0,
+            "debounceMs": 90,
+            "streamGapMs": 50,
+            "streamPageTurns": 3
+          },
+          "browserVersion": "141.0.7390.37",
+          "metrics": {
+            "startupMs": {
+              "count": 2,
+              "min": 352.09999999962747,
+              "median": 352.09999999962747,
+              "p90": 354.90000000037253,
+              "max": 354.90000000037253
+            },
+            "filterMs": {
+              "count": 2,
+              "min": 97.79999999981374,
+              "median": 97.79999999981374,
+              "p90": 103.09999999962747,
+              "max": 103.09999999962747
+            },
+            "startupTransferBytes": {
+              "count": 2,
+              "min": 9709,
+              "median": 9709,
+              "p90": 9709,
+              "max": 9709
+            },
+            "blockingMs": {
+              "count": 2,
+              "min": 0,
+              "median": 0,
+              "p90": 0,
+              "max": 0
+            }
+          },
+          "checks": [
+            {
+              "metric": "startupMs",
+              "unit": "ms",
+              "actual": 354.90000000037253,
+              "limit": 5500,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "filterMs",
+              "unit": "ms",
+              "actual": 103.09999999962747,
+              "limit": 700,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "startupTransferBytes",
+              "unit": "bytes",
+              "actual": 9709,
+              "limit": 700000,
+              "passed": true,
+              "excess": 0
+            },
+            {
+              "metric": "blockingMs",
+              "unit": "ms",
+              "actual": 0,
+              "limit": 700,
+              "passed": true,
+              "excess": 0
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "evidence": [
+    {
+      "manifest": {
+        "schema": 1,
+        "variant": "single",
+        "entry": "assets/page-399c6390.js",
+        "assets": {
+          "assets/page-399c6390.js": {
+            "type": "script",
+            "bytes": 21452,
+            "gzipBytes": 6763,
+            "sha256": "784d3b847c5feabdd7983ecda332f5bdb3acecbcbe8e96628b9e9a03035d4fd6",
+            "imports": [],
+            "modules": [
+              {
+                "source": "src/market/catalog.js",
+                "bytes": 1635
+              },
+              {
+                "source": "src/market/controller.js",
+                "bytes": 6985
+              },
+              {
+                "source": "src/market/detail.js",
+                "bytes": 3606
+              },
+              {
+                "source": "src/market/page.js",
+                "bytes": 8575
+              }
+            ]
+          },
+          "index.html": {
+            "type": "document",
+            "bytes": 1647,
+            "gzipBytes": 895,
+            "sha256": "9b1ce4b977d32a8b77c29457c3278adf948ac014e781feded886e8c9900f48f6",
+            "imports": [],
+            "modules": []
+          },
+          "market.css": {
+            "type": "style",
+            "bytes": 2085,
+            "gzipBytes": 892,
+            "sha256": "bc3a14138e946d178424bc322960520db1727a5c2c51ab84b9c6d3daea2e349f",
+            "imports": [],
+            "modules": []
+          }
+        },
+        "id": "a8d1a1c4789a5432cd5ef28eb6dfb299cc085e77c25b63f1d329f5d270be03f5"
+      },
+      "measurements": [
+        {
+          "schema": 1,
+          "buildId": "a8d1a1c4789a5432cd5ef28eb6dfb299cc085e77c25b63f1d329f5d270be03f5",
+          "variant": "single",
+          "scenario": "desk-browse",
+          "sample": 1,
+          "browserVersion": "141.0.7390.37",
+          "durations": {
+            "startup": 113.90000000037253,
+            "filter": 27.09999999962747,
+            "detail": 27.899999999441206,
+            "compare": 0.2999999998137355
+          },
+          "resources": [
+            {
+              "name": "market.css",
+              "kind": "style",
+              "phase": "startup",
+              "startMs": 32.10000000055879,
+              "durationMs": 29.199999999254942,
+              "transferBytes": 1192,
+              "encodedBytes": 892,
+              "decodedBytes": 2085,
+              "cached": false
+            },
+            {
+              "name": "assets/page-399c6390.js",
+              "kind": "script",
+              "phase": "startup",
+              "startMs": 32.299999999813735,
+              "durationMs": 33.80000000074506,
+              "transferBytes": 7063,
+              "encodedBytes": 6763,
+              "decodedBytes": 21452,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 84.20000000018626,
+              "durationMs": 27.700000000186265,
+              "transferBytes": 1331,
+              "encodedBytes": 1031,
+              "decodedBytes": 5860,
+              "cached": false
+            },
+            {
+              "name": "favicon.ico",
+              "kind": "other",
+              "phase": "startup",
+              "startMs": 89.5,
+              "durationMs": 3.7999999998137355,
+              "transferBytes": 0,
+              "encodedBytes": 0,
+              "decodedBytes": 0,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 148.6000000005588,
+              "durationMs": 26.09999999962747,
+              "transferBytes": 1191,
+              "encodedBytes": 891,
+              "decodedBytes": 5732,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "filter",
+              "startMs": 178.6000000005588,
+              "durationMs": 25.5,
+              "transferBytes": 1191,
+              "encodedBytes": 891,
+              "decodedBytes": 5732,
+              "cached": false
+            },
+            {
+              "name": "api/orders/OP-00237",
+              "kind": "data",
+              "phase": "detail",
+              "startMs": 257.79999999981374,
+              "durationMs": 26.700000000186265,
+              "transferBytes": 603,
+              "encodedBytes": 303,
+              "decodedBytes": 381,
+              "cached": false
+            }
+          ],
+          "grouped": {
+            "startup": {
+              "requests": 5,
+              "scriptDecodedBytes": 21452,
+              "scriptTransferBytes": 7063,
+              "transferBytes": 10777,
+              "dataTransferBytes": 2522,
+              "cacheHits": 0,
+              "scripts": [
+                "assets/page-399c6390.js"
+              ]
+            },
+            "filter": {
+              "requests": 1,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 1191,
+              "dataTransferBytes": 1191,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "stream": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "detail": {
+              "requests": 1,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 603,
+              "dataTransferBytes": 603,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "compare": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            }
+          },
+          "longTasks": {
+            "startup": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "filter": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "stream": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "detail": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "compare": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            }
+          },
+          "observed": {
+            "initial": {
+              "count": 218,
+              "ids": [
+                "OP-00240",
+                "OP-00239",
+                "OP-00238",
+                "OP-00237",
+                "OP-00236",
+                "OP-00235",
+                "OP-00234",
+                "OP-00233",
+                "OP-00231",
+                "OP-00230",
+                "OP-00229",
+                "OP-00228",
+                "OP-00227",
+                "OP-00226",
+                "OP-00225",
+                "OP-00224",
+                "OP-00223",
+                "OP-00222",
+                "OP-00220",
+                "OP-00219",
+                "OP-00218",
+                "OP-00217",
+                "OP-00216",
+                "OP-00215",
+                "OP-00214",
+                "OP-00213",
+                "OP-00212",
+                "OP-00211",
+                "OP-00209",
+                "OP-00208"
+              ]
+            },
+            "filtered": {
+              "count": 54,
+              "ids": [
+                "OP-00237",
+                "OP-00233",
+                "OP-00229",
+                "OP-00225",
+                "OP-00217",
+                "OP-00213",
+                "OP-00209",
+                "OP-00205",
+                "OP-00201",
+                "OP-00197",
+                "OP-00193",
+                "OP-00189",
+                "OP-00185",
+                "OP-00181",
+                "OP-00173",
+                "OP-00169",
+                "OP-00165",
+                "OP-00161",
+                "OP-00157",
+                "OP-00153",
+                "OP-00149",
+                "OP-00145",
+                "OP-00141",
+                "OP-00137",
+                "OP-00129",
+                "OP-00125",
+                "OP-00121",
+                "OP-00117",
+                "OP-00113",
+                "OP-00109"
+              ]
+            },
+            "detailId": "OP-00237",
+            "comparisonIds": [
+              "OP-00237",
+              "OP-00233"
+            ]
+          },
+          "coverage": [
+            {
+              "phase": "startup",
+              "scripts": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "cumulativeUsed": 10531,
+                  "newlyUsed": 10531
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "used": 10531
+                }
+              ]
+            },
+            {
+              "phase": "filter",
+              "scripts": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "cumulativeUsed": 11709,
+                  "newlyUsed": 1178
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "used": 11709
+                }
+              ]
+            },
+            {
+              "phase": "detail",
+              "scripts": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "cumulativeUsed": 14913,
+                  "newlyUsed": 3204
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "used": 14913
+                }
+              ]
+            },
+            {
+              "phase": "compare",
+              "scripts": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "cumulativeUsed": 17563,
+                  "newlyUsed": 2650
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "used": 17563
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "domContentLoaded": 84.40000000037253,
+            "responseEnd": 28.799999999813735,
+            "transferBytes": 1195
+          },
+          "history": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 895,
+              "elapsedMs": 1.2738749999999754
+            },
+            {
+              "path": "/market.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.3704169999999749
+            },
+            {
+              "path": "/assets/page-399c6390.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 6763,
+              "elapsedMs": 0.13458300000002055
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1031,
+              "elapsedMs": 0.6251670000000331
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 891,
+              "elapsedMs": 0.4426659999999174
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 891,
+              "elapsedMs": 0.36970800000005966
+            },
+            {
+              "path": "/api/orders/OP-00237",
+              "method": "GET",
+              "status": 200,
+              "bytes": 303,
+              "elapsedMs": 0.3224999999999909
+            }
+          ]
+        },
+        {
+          "schema": 1,
+          "buildId": "a8d1a1c4789a5432cd5ef28eb6dfb299cc085e77c25b63f1d329f5d270be03f5",
+          "variant": "single",
+          "scenario": "desk-browse",
+          "sample": 2,
+          "browserVersion": "141.0.7390.37",
+          "durations": {
+            "startup": 100.59999999962747,
+            "filter": 27.799999999813735,
+            "detail": 27.299999999813735,
+            "compare": 0.20000000018626451
+          },
+          "resources": [
+            {
+              "name": "market.css",
+              "kind": "style",
+              "phase": "startup",
+              "startMs": 30.200000000186265,
+              "durationMs": 26.799999999813735,
+              "transferBytes": 1192,
+              "encodedBytes": 892,
+              "decodedBytes": 2085,
+              "cached": false
+            },
+            {
+              "name": "assets/page-399c6390.js",
+              "kind": "script",
+              "phase": "startup",
+              "startMs": 30.399999999441206,
+              "durationMs": 31.600000000558794,
+              "transferBytes": 7063,
+              "encodedBytes": 6763,
+              "decodedBytes": 21452,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 74.59999999962747,
+              "durationMs": 24.40000000037253,
+              "transferBytes": 1331,
+              "encodedBytes": 1031,
+              "decodedBytes": 5860,
+              "cached": false
+            },
+            {
+              "name": "favicon.ico",
+              "kind": "other",
+              "phase": "startup",
+              "startMs": 86.70000000018626,
+              "durationMs": 0.599999999627471,
+              "transferBytes": 0,
+              "encodedBytes": 0,
+              "decodedBytes": 0,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 136.3999999994412,
+              "durationMs": 26.40000000037253,
+              "transferBytes": 1191,
+              "encodedBytes": 891,
+              "decodedBytes": 5732,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "filter",
+              "startMs": 169.20000000018626,
+              "durationMs": 26.59999999962747,
+              "transferBytes": 1191,
+              "encodedBytes": 891,
+              "decodedBytes": 5732,
+              "cached": false
+            },
+            {
+              "name": "api/orders/OP-00237",
+              "kind": "data",
+              "phase": "detail",
+              "startMs": 250.70000000018626,
+              "durationMs": 26,
+              "transferBytes": 603,
+              "encodedBytes": 303,
+              "decodedBytes": 381,
+              "cached": false
+            }
+          ],
+          "grouped": {
+            "startup": {
+              "requests": 5,
+              "scriptDecodedBytes": 21452,
+              "scriptTransferBytes": 7063,
+              "transferBytes": 10777,
+              "dataTransferBytes": 2522,
+              "cacheHits": 0,
+              "scripts": [
+                "assets/page-399c6390.js"
+              ]
+            },
+            "filter": {
+              "requests": 1,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 1191,
+              "dataTransferBytes": 1191,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "stream": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "detail": {
+              "requests": 1,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 603,
+              "dataTransferBytes": 603,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "compare": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            }
+          },
+          "longTasks": {
+            "startup": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "filter": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "stream": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "detail": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "compare": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            }
+          },
+          "observed": {
+            "initial": {
+              "count": 218,
+              "ids": [
+                "OP-00240",
+                "OP-00239",
+                "OP-00238",
+                "OP-00237",
+                "OP-00236",
+                "OP-00235",
+                "OP-00234",
+                "OP-00233",
+                "OP-00231",
+                "OP-00230",
+                "OP-00229",
+                "OP-00228",
+                "OP-00227",
+                "OP-00226",
+                "OP-00225",
+                "OP-00224",
+                "OP-00223",
+                "OP-00222",
+                "OP-00220",
+                "OP-00219",
+                "OP-00218",
+                "OP-00217",
+                "OP-00216",
+                "OP-00215",
+                "OP-00214",
+                "OP-00213",
+                "OP-00212",
+                "OP-00211",
+                "OP-00209",
+                "OP-00208"
+              ]
+            },
+            "filtered": {
+              "count": 54,
+              "ids": [
+                "OP-00237",
+                "OP-00233",
+                "OP-00229",
+                "OP-00225",
+                "OP-00217",
+                "OP-00213",
+                "OP-00209",
+                "OP-00205",
+                "OP-00201",
+                "OP-00197",
+                "OP-00193",
+                "OP-00189",
+                "OP-00185",
+                "OP-00181",
+                "OP-00173",
+                "OP-00169",
+                "OP-00165",
+                "OP-00161",
+                "OP-00157",
+                "OP-00153",
+                "OP-00149",
+                "OP-00145",
+                "OP-00141",
+                "OP-00137",
+                "OP-00129",
+                "OP-00125",
+                "OP-00121",
+                "OP-00117",
+                "OP-00113",
+                "OP-00109"
+              ]
+            },
+            "detailId": "OP-00237",
+            "comparisonIds": [
+              "OP-00237",
+              "OP-00233"
+            ]
+          },
+          "coverage": [
+            {
+              "phase": "startup",
+              "scripts": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "cumulativeUsed": 10531,
+                  "newlyUsed": 10531
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "used": 10531
+                }
+              ]
+            },
+            {
+              "phase": "filter",
+              "scripts": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "cumulativeUsed": 11709,
+                  "newlyUsed": 1178
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "used": 11709
+                }
+              ]
+            },
+            {
+              "phase": "detail",
+              "scripts": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "cumulativeUsed": 14913,
+                  "newlyUsed": 3204
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "used": 14913
+                }
+              ]
+            },
+            {
+              "phase": "compare",
+              "scripts": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "cumulativeUsed": 17563,
+                  "newlyUsed": 2650
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "used": 17563
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "domContentLoaded": 74.79999999981374,
+            "responseEnd": 28.59999999962747,
+            "transferBytes": 1195
+          },
+          "history": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 895,
+              "elapsedMs": 0.11675000000013824
+            },
+            {
+              "path": "/market.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.10524999999984175
+            },
+            {
+              "path": "/assets/page-399c6390.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 6763,
+              "elapsedMs": 0.06445800000005875
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1031,
+              "elapsedMs": 0.31475000000000364
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 891,
+              "elapsedMs": 0.28029099999980644
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 891,
+              "elapsedMs": 0.34816700000010314
+            },
+            {
+              "path": "/api/orders/OP-00237",
+              "method": "GET",
+              "status": 200,
+              "bytes": 303,
+              "elapsedMs": 0.20166700000004312
+            }
+          ]
+        },
+        {
+          "schema": 1,
+          "buildId": "a8d1a1c4789a5432cd5ef28eb6dfb299cc085e77c25b63f1d329f5d270be03f5",
+          "variant": "single",
+          "scenario": "mobile-filter",
+          "sample": 1,
+          "browserVersion": "141.0.7390.37",
+          "durations": {
+            "startup": 358.80000000074506,
+            "filter": 98.59999999962747
+          },
+          "resources": [
+            {
+              "name": "market.css",
+              "kind": "style",
+              "phase": "startup",
+              "startMs": 104.20000000018626,
+              "durationMs": 103.5,
+              "transferBytes": 1192,
+              "encodedBytes": 892,
+              "decodedBytes": 2085,
+              "cached": false
+            },
+            {
+              "name": "assets/page-399c6390.js",
+              "kind": "script",
+              "phase": "startup",
+              "startMs": 104.80000000074506,
+              "durationMs": 136,
+              "transferBytes": 7063,
+              "encodedBytes": 6763,
+              "decodedBytes": 21452,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 257.40000000037253,
+              "durationMs": 97,
+              "transferBytes": 1349,
+              "encodedBytes": 1049,
+              "decodedBytes": 5895,
+              "cached": false
+            },
+            {
+              "name": "favicon.ico",
+              "kind": "other",
+              "phase": "startup",
+              "startMs": 289,
+              "durationMs": 0.40000000037252903,
+              "transferBytes": 0,
+              "encodedBytes": 0,
+              "decodedBytes": 0,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 423.80000000074506,
+              "durationMs": 43.89999999944121,
+              "transferBytes": 0,
+              "encodedBytes": 0,
+              "decodedBytes": 0,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "filter",
+              "startMs": 458.80000000074506,
+              "durationMs": 95.09999999962747,
+              "transferBytes": 1221,
+              "encodedBytes": 921,
+              "decodedBytes": 6010,
+              "cached": false
+            }
+          ],
+          "grouped": {
+            "startup": {
+              "requests": 5,
+              "scriptDecodedBytes": 21452,
+              "scriptTransferBytes": 7063,
+              "transferBytes": 9604,
+              "dataTransferBytes": 1349,
+              "cacheHits": 0,
+              "scripts": [
+                "assets/page-399c6390.js"
+              ]
+            },
+            "filter": {
+              "requests": 1,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 1221,
+              "dataTransferBytes": 1221,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "stream": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "detail": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "compare": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            }
+          },
+          "longTasks": {
+            "startup": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "filter": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "stream": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "detail": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "compare": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            }
+          },
+          "observed": {
+            "initial": {
+              "count": 1090,
+              "ids": [
+                "OP-01199",
+                "OP-01198",
+                "OP-01197",
+                "OP-01196",
+                "OP-01195",
+                "OP-01194",
+                "OP-01193",
+                "OP-01192",
+                "OP-01191",
+                "OP-01190",
+                "OP-01188",
+                "OP-01187",
+                "OP-01186",
+                "OP-01185",
+                "OP-01184",
+                "OP-01183",
+                "OP-01182",
+                "OP-01181",
+                "OP-01180",
+                "OP-01179",
+                "OP-01177",
+                "OP-01176",
+                "OP-01175",
+                "OP-01174",
+                "OP-01173",
+                "OP-01172",
+                "OP-01171",
+                "OP-01170",
+                "OP-01169",
+                "OP-01168"
+              ]
+            },
+            "filtered": {
+              "count": 273,
+              "ids": [
+                "OP-01199",
+                "OP-01195",
+                "OP-01191",
+                "OP-01187",
+                "OP-01183",
+                "OP-01179",
+                "OP-01175",
+                "OP-01171",
+                "OP-01163",
+                "OP-01159",
+                "OP-01155",
+                "OP-01151",
+                "OP-01147",
+                "OP-01143",
+                "OP-01139",
+                "OP-01135",
+                "OP-01131",
+                "OP-01127",
+                "OP-01119",
+                "OP-01115",
+                "OP-01111",
+                "OP-01107",
+                "OP-01103",
+                "OP-01099",
+                "OP-01095",
+                "OP-01091",
+                "OP-01087",
+                "OP-01083",
+                "OP-01075",
+                "OP-01071"
+              ]
+            }
+          },
+          "coverage": [
+            {
+              "phase": "startup",
+              "scripts": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "cumulativeUsed": 10531,
+                  "newlyUsed": 10531
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "used": 10531
+                }
+              ]
+            },
+            {
+              "phase": "filter",
+              "scripts": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "cumulativeUsed": 11874,
+                  "newlyUsed": 1343
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "used": 11874
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "domContentLoaded": 257.80000000074506,
+            "responseEnd": 100.5,
+            "transferBytes": 1195
+          },
+          "history": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 895,
+              "elapsedMs": 0.1222499999998945
+            },
+            {
+              "path": "/market.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.13124999999990905
+            },
+            {
+              "path": "/assets/page-399c6390.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 6763,
+              "elapsedMs": 0.1508750000002692
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1049,
+              "elapsedMs": 0.4901249999998072
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 921,
+              "elapsedMs": 0.24091700000008132
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 921,
+              "elapsedMs": 0.26454199999989214
+            }
+          ]
+        },
+        {
+          "schema": 1,
+          "buildId": "a8d1a1c4789a5432cd5ef28eb6dfb299cc085e77c25b63f1d329f5d270be03f5",
+          "variant": "single",
+          "scenario": "mobile-filter",
+          "sample": 2,
+          "browserVersion": "141.0.7390.37",
+          "durations": {
+            "startup": 355.6000000005588,
+            "filter": 102.59999999962747
+          },
+          "resources": [
+            {
+              "name": "market.css",
+              "kind": "style",
+              "phase": "startup",
+              "startMs": 99.20000000018626,
+              "durationMs": 102,
+              "transferBytes": 1192,
+              "encodedBytes": 892,
+              "decodedBytes": 2085,
+              "cached": false
+            },
+            {
+              "name": "assets/page-399c6390.js",
+              "kind": "script",
+              "phase": "startup",
+              "startMs": 99.40000000037253,
+              "durationMs": 134.79999999981374,
+              "transferBytes": 7063,
+              "encodedBytes": 6763,
+              "decodedBytes": 21452,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 250,
+              "durationMs": 99,
+              "transferBytes": 1349,
+              "encodedBytes": 1049,
+              "decodedBytes": 5895,
+              "cached": false
+            },
+            {
+              "name": "favicon.ico",
+              "kind": "other",
+              "phase": "startup",
+              "startMs": 281.20000000018626,
+              "durationMs": 0.40000000037252903,
+              "transferBytes": 0,
+              "encodedBytes": 0,
+              "decodedBytes": 0,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 410.1000000005588,
+              "durationMs": 44.700000000186265,
+              "transferBytes": 0,
+              "encodedBytes": 0,
+              "decodedBytes": 0,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "filter",
+              "startMs": 443,
+              "durationMs": 98.90000000037253,
+              "transferBytes": 1221,
+              "encodedBytes": 921,
+              "decodedBytes": 6010,
+              "cached": false
+            }
+          ],
+          "grouped": {
+            "startup": {
+              "requests": 5,
+              "scriptDecodedBytes": 21452,
+              "scriptTransferBytes": 7063,
+              "transferBytes": 9604,
+              "dataTransferBytes": 1349,
+              "cacheHits": 0,
+              "scripts": [
+                "assets/page-399c6390.js"
+              ]
+            },
+            "filter": {
+              "requests": 1,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 1221,
+              "dataTransferBytes": 1221,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "stream": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "detail": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "compare": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            }
+          },
+          "longTasks": {
+            "startup": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "filter": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "stream": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "detail": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "compare": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            }
+          },
+          "observed": {
+            "initial": {
+              "count": 1090,
+              "ids": [
+                "OP-01199",
+                "OP-01198",
+                "OP-01197",
+                "OP-01196",
+                "OP-01195",
+                "OP-01194",
+                "OP-01193",
+                "OP-01192",
+                "OP-01191",
+                "OP-01190",
+                "OP-01188",
+                "OP-01187",
+                "OP-01186",
+                "OP-01185",
+                "OP-01184",
+                "OP-01183",
+                "OP-01182",
+                "OP-01181",
+                "OP-01180",
+                "OP-01179",
+                "OP-01177",
+                "OP-01176",
+                "OP-01175",
+                "OP-01174",
+                "OP-01173",
+                "OP-01172",
+                "OP-01171",
+                "OP-01170",
+                "OP-01169",
+                "OP-01168"
+              ]
+            },
+            "filtered": {
+              "count": 273,
+              "ids": [
+                "OP-01199",
+                "OP-01195",
+                "OP-01191",
+                "OP-01187",
+                "OP-01183",
+                "OP-01179",
+                "OP-01175",
+                "OP-01171",
+                "OP-01163",
+                "OP-01159",
+                "OP-01155",
+                "OP-01151",
+                "OP-01147",
+                "OP-01143",
+                "OP-01139",
+                "OP-01135",
+                "OP-01131",
+                "OP-01127",
+                "OP-01119",
+                "OP-01115",
+                "OP-01111",
+                "OP-01107",
+                "OP-01103",
+                "OP-01099",
+                "OP-01095",
+                "OP-01091",
+                "OP-01087",
+                "OP-01083",
+                "OP-01075",
+                "OP-01071"
+              ]
+            }
+          },
+          "coverage": [
+            {
+              "phase": "startup",
+              "scripts": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "cumulativeUsed": 10531,
+                  "newlyUsed": 10531
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "used": 10531
+                }
+              ]
+            },
+            {
+              "phase": "filter",
+              "scripts": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "cumulativeUsed": 11874,
+                  "newlyUsed": 1343
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-399c6390.js",
+                  "sourceCodeUnits": 20975,
+                  "used": 11874
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "domContentLoaded": 250,
+            "responseEnd": 95.30000000074506,
+            "transferBytes": 1195
+          },
+          "history": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 895,
+              "elapsedMs": 0.10612500000024738
+            },
+            {
+              "path": "/market.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.11329200000000128
+            },
+            {
+              "path": "/assets/page-399c6390.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 6763,
+              "elapsedMs": 0.05608299999994415
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1049,
+              "elapsedMs": 0.35191600000007384
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 921,
+              "elapsedMs": 0.23670800000036252
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 921,
+              "elapsedMs": 0.23062500000014552
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "manifest": {
+        "schema": 1,
+        "variant": "split",
+        "entry": "assets/page-ef70dbb8.js",
+        "assets": {
+          "assets/detail-959a05f5.js": {
+            "type": "script",
+            "bytes": 3859,
+            "gzipBytes": 1431,
+            "sha256": "6c8a1c8cbfc7c73a1cae2346846991317ea74cf855e20ee20abcdf141e6acc20",
+            "imports": [
+              {
+                "name": "assets/page-ef70dbb8.js",
+                "kind": "import-statement"
+              }
+            ],
+            "modules": [
+              {
+                "source": "src/market/detail.js",
+                "bytes": 3606
+              }
+            ]
+          },
+          "assets/page-ef70dbb8.js": {
+            "type": "script",
+            "bytes": 17523,
+            "gzipBytes": 5676,
+            "sha256": "5e2a5af1b2c4c2e6438938da14a469d3a2134813785ebb7757c2eab48039f985",
+            "imports": [
+              {
+                "name": "assets/detail-959a05f5.js",
+                "kind": "dynamic-import"
+              },
+              {
+                "name": "assets/detail-959a05f5.js",
+                "kind": "dynamic-import"
+              }
+            ],
+            "modules": [
+              {
+                "source": "src/market/catalog.js",
+                "bytes": 1635
+              },
+              {
+                "source": "src/market/controller.js",
+                "bytes": 6985
+              },
+              {
+                "source": "src/market/page.js",
+                "bytes": 8537
+              }
+            ]
+          },
+          "index.html": {
+            "type": "document",
+            "bytes": 1647,
+            "gzipBytes": 892,
+            "sha256": "48155396e418f1cdbf9eedbe4b8a4a9047fe4fa5fed427f355bba5f28be7b159",
+            "imports": [],
+            "modules": []
+          },
+          "market.css": {
+            "type": "style",
+            "bytes": 2085,
+            "gzipBytes": 892,
+            "sha256": "bc3a14138e946d178424bc322960520db1727a5c2c51ab84b9c6d3daea2e349f",
+            "imports": [],
+            "modules": []
+          }
+        },
+        "id": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020"
+      },
+      "measurements": [
+        {
+          "schema": 1,
+          "buildId": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020",
+          "variant": "split",
+          "scenario": "desk-browse",
+          "sample": 1,
+          "browserVersion": "141.0.7390.37",
+          "durations": {
+            "startup": 94.90000000037253,
+            "filter": 26.299999999813735,
+            "detail": 29.5,
+            "compare": 17.90000000037253
+          },
+          "resources": [
+            {
+              "name": "market.css",
+              "kind": "style",
+              "phase": "startup",
+              "startMs": 26.700000000186265,
+              "durationMs": 25.799999999813735,
+              "transferBytes": 1192,
+              "encodedBytes": 892,
+              "decodedBytes": 2085,
+              "cached": false
+            },
+            {
+              "name": "assets/page-ef70dbb8.js",
+              "kind": "script",
+              "phase": "startup",
+              "startMs": 26.90000000037253,
+              "durationMs": 31.200000000186265,
+              "transferBytes": 5976,
+              "encodedBytes": 5676,
+              "decodedBytes": 17523,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 69.1000000005588,
+              "durationMs": 23.899999999441206,
+              "transferBytes": 1331,
+              "encodedBytes": 1031,
+              "decodedBytes": 5860,
+              "cached": false
+            },
+            {
+              "name": "favicon.ico",
+              "kind": "other",
+              "phase": "startup",
+              "startMs": 75,
+              "durationMs": 0.6000000005587935,
+              "transferBytes": 0,
+              "encodedBytes": 0,
+              "decodedBytes": 0,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 120.40000000037253,
+              "durationMs": 27.09999999962747,
+              "transferBytes": 1191,
+              "encodedBytes": 891,
+              "decodedBytes": 5732,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "filter",
+              "startMs": 152,
+              "durationMs": 25.100000000558794,
+              "transferBytes": 1191,
+              "encodedBytes": 891,
+              "decodedBytes": 5732,
+              "cached": false
+            },
+            {
+              "name": "assets/detail-959a05f5.js",
+              "kind": "script",
+              "phase": "detail",
+              "startMs": 218.70000000018626,
+              "durationMs": 28.5,
+              "transferBytes": 1731,
+              "encodedBytes": 1431,
+              "decodedBytes": 3859,
+              "cached": false
+            },
+            {
+              "name": "api/orders/OP-00237",
+              "kind": "data",
+              "phase": "detail",
+              "startMs": 218.79999999981374,
+              "durationMs": 26.300000000745058,
+              "transferBytes": 603,
+              "encodedBytes": 303,
+              "decodedBytes": 381,
+              "cached": false
+            }
+          ],
+          "grouped": {
+            "startup": {
+              "requests": 5,
+              "scriptDecodedBytes": 17523,
+              "scriptTransferBytes": 5976,
+              "transferBytes": 9690,
+              "dataTransferBytes": 2522,
+              "cacheHits": 0,
+              "scripts": [
+                "assets/page-ef70dbb8.js"
+              ]
+            },
+            "filter": {
+              "requests": 1,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 1191,
+              "dataTransferBytes": 1191,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "stream": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "detail": {
+              "requests": 2,
+              "scriptDecodedBytes": 3859,
+              "scriptTransferBytes": 1731,
+              "transferBytes": 2334,
+              "dataTransferBytes": 603,
+              "cacheHits": 0,
+              "scripts": [
+                "assets/detail-959a05f5.js"
+              ]
+            },
+            "compare": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            }
+          },
+          "longTasks": {
+            "startup": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "filter": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "stream": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "detail": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "compare": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            }
+          },
+          "observed": {
+            "initial": {
+              "count": 218,
+              "ids": [
+                "OP-00240",
+                "OP-00239",
+                "OP-00238",
+                "OP-00237",
+                "OP-00236",
+                "OP-00235",
+                "OP-00234",
+                "OP-00233",
+                "OP-00231",
+                "OP-00230",
+                "OP-00229",
+                "OP-00228",
+                "OP-00227",
+                "OP-00226",
+                "OP-00225",
+                "OP-00224",
+                "OP-00223",
+                "OP-00222",
+                "OP-00220",
+                "OP-00219",
+                "OP-00218",
+                "OP-00217",
+                "OP-00216",
+                "OP-00215",
+                "OP-00214",
+                "OP-00213",
+                "OP-00212",
+                "OP-00211",
+                "OP-00209",
+                "OP-00208"
+              ]
+            },
+            "filtered": {
+              "count": 54,
+              "ids": [
+                "OP-00237",
+                "OP-00233",
+                "OP-00229",
+                "OP-00225",
+                "OP-00217",
+                "OP-00213",
+                "OP-00209",
+                "OP-00205",
+                "OP-00201",
+                "OP-00197",
+                "OP-00193",
+                "OP-00189",
+                "OP-00185",
+                "OP-00181",
+                "OP-00173",
+                "OP-00169",
+                "OP-00165",
+                "OP-00161",
+                "OP-00157",
+                "OP-00153",
+                "OP-00149",
+                "OP-00145",
+                "OP-00141",
+                "OP-00137",
+                "OP-00129",
+                "OP-00125",
+                "OP-00121",
+                "OP-00117",
+                "OP-00113",
+                "OP-00109"
+              ]
+            },
+            "detailId": "OP-00237",
+            "comparisonIds": [
+              "OP-00237",
+              "OP-00233"
+            ]
+          },
+          "coverage": [
+            {
+              "phase": "startup",
+              "scripts": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 10374,
+                  "newlyUsed": 10374
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 10374
+                }
+              ]
+            },
+            {
+              "phase": "filter",
+              "scripts": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 11552,
+                  "newlyUsed": 1178
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 11552
+                }
+              ]
+            },
+            {
+              "phase": "detail",
+              "scripts": [
+                {
+                  "name": "assets/detail-959a05f5.js",
+                  "sourceCodeUnits": 3723,
+                  "cumulativeUsed": 1940,
+                  "newlyUsed": 1940
+                },
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 12922,
+                  "newlyUsed": 1370
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/detail-959a05f5.js",
+                  "sourceCodeUnits": 3723,
+                  "used": 1940
+                },
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 12922
+                }
+              ]
+            },
+            {
+              "phase": "compare",
+              "scripts": [
+                {
+                  "name": "assets/detail-959a05f5.js",
+                  "sourceCodeUnits": 3723,
+                  "cumulativeUsed": 3533,
+                  "newlyUsed": 1593
+                },
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 13960,
+                  "newlyUsed": 1038
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/detail-959a05f5.js",
+                  "sourceCodeUnits": 3723,
+                  "used": 3533
+                },
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 13960
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "domContentLoaded": 69.29999999981374,
+            "responseEnd": 25.299999999813735,
+            "transferBytes": 1192
+          },
+          "history": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.16800000000012005
+            },
+            {
+              "path": "/market.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.4027499999999691
+            },
+            {
+              "path": "/assets/page-ef70dbb8.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 5676,
+              "elapsedMs": 0.17391600000019025
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1031,
+              "elapsedMs": 0.4183749999999691
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 891,
+              "elapsedMs": 0.2963330000000042
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 891,
+              "elapsedMs": 0.25412500000015825
+            },
+            {
+              "path": "/assets/detail-959a05f5.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1431,
+              "elapsedMs": 0.11362499999995634
+            },
+            {
+              "path": "/api/orders/OP-00237",
+              "method": "GET",
+              "status": 200,
+              "bytes": 303,
+              "elapsedMs": 0.12229200000001583
+            }
+          ]
+        },
+        {
+          "schema": 1,
+          "buildId": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020",
+          "variant": "split",
+          "scenario": "desk-browse",
+          "sample": 2,
+          "browserVersion": "141.0.7390.37",
+          "durations": {
+            "startup": 116.6000000005588,
+            "filter": 29.700000000186265,
+            "detail": 29.699999999254942,
+            "compare": 13.599999999627471
+          },
+          "resources": [
+            {
+              "name": "market.css",
+              "kind": "style",
+              "phase": "startup",
+              "startMs": 27.600000000558794,
+              "durationMs": 29,
+              "transferBytes": 1192,
+              "encodedBytes": 892,
+              "decodedBytes": 2085,
+              "cached": false
+            },
+            {
+              "name": "assets/page-ef70dbb8.js",
+              "kind": "script",
+              "phase": "startup",
+              "startMs": 27.700000000186265,
+              "durationMs": 34.59999999962747,
+              "transferBytes": 5976,
+              "encodedBytes": 5676,
+              "decodedBytes": 17523,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 88.6000000005588,
+              "durationMs": 25.899999999441206,
+              "transferBytes": 1331,
+              "encodedBytes": 1031,
+              "decodedBytes": 5860,
+              "cached": false
+            },
+            {
+              "name": "favicon.ico",
+              "kind": "other",
+              "phase": "startup",
+              "startMs": 105.29999999981374,
+              "durationMs": 0.900000000372529,
+              "transferBytes": 0,
+              "encodedBytes": 0,
+              "decodedBytes": 0,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 160.90000000037253,
+              "durationMs": 27.200000000186265,
+              "transferBytes": 1191,
+              "encodedBytes": 891,
+              "decodedBytes": 5732,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "filter",
+              "startMs": 202.29999999981374,
+              "durationMs": 28.300000000745058,
+              "transferBytes": 1191,
+              "encodedBytes": 891,
+              "decodedBytes": 5732,
+              "cached": false
+            },
+            {
+              "name": "assets/detail-959a05f5.js",
+              "kind": "script",
+              "phase": "detail",
+              "startMs": 282.79999999981374,
+              "durationMs": 27.800000000745058,
+              "transferBytes": 1731,
+              "encodedBytes": 1431,
+              "decodedBytes": 3859,
+              "cached": false
+            },
+            {
+              "name": "api/orders/OP-00237",
+              "kind": "data",
+              "phase": "detail",
+              "startMs": 282.90000000037253,
+              "durationMs": 28.59999999962747,
+              "transferBytes": 603,
+              "encodedBytes": 303,
+              "decodedBytes": 381,
+              "cached": false
+            }
+          ],
+          "grouped": {
+            "startup": {
+              "requests": 5,
+              "scriptDecodedBytes": 17523,
+              "scriptTransferBytes": 5976,
+              "transferBytes": 9690,
+              "dataTransferBytes": 2522,
+              "cacheHits": 0,
+              "scripts": [
+                "assets/page-ef70dbb8.js"
+              ]
+            },
+            "filter": {
+              "requests": 1,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 1191,
+              "dataTransferBytes": 1191,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "stream": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "detail": {
+              "requests": 2,
+              "scriptDecodedBytes": 3859,
+              "scriptTransferBytes": 1731,
+              "transferBytes": 2334,
+              "dataTransferBytes": 603,
+              "cacheHits": 0,
+              "scripts": [
+                "assets/detail-959a05f5.js"
+              ]
+            },
+            "compare": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            }
+          },
+          "longTasks": {
+            "startup": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "filter": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "stream": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "detail": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "compare": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            }
+          },
+          "observed": {
+            "initial": {
+              "count": 218,
+              "ids": [
+                "OP-00240",
+                "OP-00239",
+                "OP-00238",
+                "OP-00237",
+                "OP-00236",
+                "OP-00235",
+                "OP-00234",
+                "OP-00233",
+                "OP-00231",
+                "OP-00230",
+                "OP-00229",
+                "OP-00228",
+                "OP-00227",
+                "OP-00226",
+                "OP-00225",
+                "OP-00224",
+                "OP-00223",
+                "OP-00222",
+                "OP-00220",
+                "OP-00219",
+                "OP-00218",
+                "OP-00217",
+                "OP-00216",
+                "OP-00215",
+                "OP-00214",
+                "OP-00213",
+                "OP-00212",
+                "OP-00211",
+                "OP-00209",
+                "OP-00208"
+              ]
+            },
+            "filtered": {
+              "count": 54,
+              "ids": [
+                "OP-00237",
+                "OP-00233",
+                "OP-00229",
+                "OP-00225",
+                "OP-00217",
+                "OP-00213",
+                "OP-00209",
+                "OP-00205",
+                "OP-00201",
+                "OP-00197",
+                "OP-00193",
+                "OP-00189",
+                "OP-00185",
+                "OP-00181",
+                "OP-00173",
+                "OP-00169",
+                "OP-00165",
+                "OP-00161",
+                "OP-00157",
+                "OP-00153",
+                "OP-00149",
+                "OP-00145",
+                "OP-00141",
+                "OP-00137",
+                "OP-00129",
+                "OP-00125",
+                "OP-00121",
+                "OP-00117",
+                "OP-00113",
+                "OP-00109"
+              ]
+            },
+            "detailId": "OP-00237",
+            "comparisonIds": [
+              "OP-00237",
+              "OP-00233"
+            ]
+          },
+          "coverage": [
+            {
+              "phase": "startup",
+              "scripts": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 10374,
+                  "newlyUsed": 10374
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 10374
+                }
+              ]
+            },
+            {
+              "phase": "filter",
+              "scripts": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 11552,
+                  "newlyUsed": 1178
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 11552
+                }
+              ]
+            },
+            {
+              "phase": "detail",
+              "scripts": [
+                {
+                  "name": "assets/detail-959a05f5.js",
+                  "sourceCodeUnits": 3723,
+                  "cumulativeUsed": 1940,
+                  "newlyUsed": 1940
+                },
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 12922,
+                  "newlyUsed": 1370
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/detail-959a05f5.js",
+                  "sourceCodeUnits": 3723,
+                  "used": 1940
+                },
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 12922
+                }
+              ]
+            },
+            {
+              "phase": "compare",
+              "scripts": [
+                {
+                  "name": "assets/detail-959a05f5.js",
+                  "sourceCodeUnits": 3723,
+                  "cumulativeUsed": 3533,
+                  "newlyUsed": 1593
+                },
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 13960,
+                  "newlyUsed": 1038
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/detail-959a05f5.js",
+                  "sourceCodeUnits": 3723,
+                  "used": 3533
+                },
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 13960
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "domContentLoaded": 88.79999999981374,
+            "responseEnd": 25.299999999813735,
+            "transferBytes": 1192
+          },
+          "history": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.12154200000009041
+            },
+            {
+              "path": "/market.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.10833299999990231
+            },
+            {
+              "path": "/assets/page-ef70dbb8.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 5676,
+              "elapsedMs": 0.05837500000006912
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1031,
+              "elapsedMs": 0.6190000000001419
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 891,
+              "elapsedMs": 0.3472079999996822
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 891,
+              "elapsedMs": 0.2682079999999587
+            },
+            {
+              "path": "/assets/detail-959a05f5.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1431,
+              "elapsedMs": 0.11787499999991269
+            },
+            {
+              "path": "/api/orders/OP-00237",
+              "method": "GET",
+              "status": 200,
+              "bytes": 303,
+              "elapsedMs": 0.15212500000006912
+            }
+          ]
+        },
+        {
+          "schema": 1,
+          "buildId": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020",
+          "variant": "split",
+          "scenario": "mobile-filter",
+          "sample": 1,
+          "browserVersion": "141.0.7390.37",
+          "durations": {
+            "startup": 352.09999999962747,
+            "filter": 103.09999999962747
+          },
+          "resources": [
+            {
+              "name": "market.css",
+              "kind": "style",
+              "phase": "startup",
+              "startMs": 98,
+              "durationMs": 104.29999999981374,
+              "transferBytes": 1192,
+              "encodedBytes": 892,
+              "decodedBytes": 2085,
+              "cached": false
+            },
+            {
+              "name": "assets/page-ef70dbb8.js",
+              "kind": "script",
+              "phase": "startup",
+              "startMs": 98,
+              "durationMs": 136.59999999962747,
+              "transferBytes": 5976,
+              "encodedBytes": 5676,
+              "decodedBytes": 17523,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 250.5,
+              "durationMs": 97.5,
+              "transferBytes": 1349,
+              "encodedBytes": 1049,
+              "decodedBytes": 5895,
+              "cached": false
+            },
+            {
+              "name": "favicon.ico",
+              "kind": "other",
+              "phase": "startup",
+              "startMs": 281,
+              "durationMs": 0.5,
+              "transferBytes": 0,
+              "encodedBytes": 0,
+              "decodedBytes": 0,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 408,
+              "durationMs": 45.69999999925494,
+              "transferBytes": 0,
+              "encodedBytes": 0,
+              "decodedBytes": 0,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "filter",
+              "startMs": 442,
+              "durationMs": 99.29999999981374,
+              "transferBytes": 1221,
+              "encodedBytes": 921,
+              "decodedBytes": 6010,
+              "cached": false
+            }
+          ],
+          "grouped": {
+            "startup": {
+              "requests": 5,
+              "scriptDecodedBytes": 17523,
+              "scriptTransferBytes": 5976,
+              "transferBytes": 8517,
+              "dataTransferBytes": 1349,
+              "cacheHits": 0,
+              "scripts": [
+                "assets/page-ef70dbb8.js"
+              ]
+            },
+            "filter": {
+              "requests": 1,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 1221,
+              "dataTransferBytes": 1221,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "stream": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "detail": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "compare": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            }
+          },
+          "longTasks": {
+            "startup": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "filter": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "stream": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "detail": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "compare": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            }
+          },
+          "observed": {
+            "initial": {
+              "count": 1090,
+              "ids": [
+                "OP-01199",
+                "OP-01198",
+                "OP-01197",
+                "OP-01196",
+                "OP-01195",
+                "OP-01194",
+                "OP-01193",
+                "OP-01192",
+                "OP-01191",
+                "OP-01190",
+                "OP-01188",
+                "OP-01187",
+                "OP-01186",
+                "OP-01185",
+                "OP-01184",
+                "OP-01183",
+                "OP-01182",
+                "OP-01181",
+                "OP-01180",
+                "OP-01179",
+                "OP-01177",
+                "OP-01176",
+                "OP-01175",
+                "OP-01174",
+                "OP-01173",
+                "OP-01172",
+                "OP-01171",
+                "OP-01170",
+                "OP-01169",
+                "OP-01168"
+              ]
+            },
+            "filtered": {
+              "count": 273,
+              "ids": [
+                "OP-01199",
+                "OP-01195",
+                "OP-01191",
+                "OP-01187",
+                "OP-01183",
+                "OP-01179",
+                "OP-01175",
+                "OP-01171",
+                "OP-01163",
+                "OP-01159",
+                "OP-01155",
+                "OP-01151",
+                "OP-01147",
+                "OP-01143",
+                "OP-01139",
+                "OP-01135",
+                "OP-01131",
+                "OP-01127",
+                "OP-01119",
+                "OP-01115",
+                "OP-01111",
+                "OP-01107",
+                "OP-01103",
+                "OP-01099",
+                "OP-01095",
+                "OP-01091",
+                "OP-01087",
+                "OP-01083",
+                "OP-01075",
+                "OP-01071"
+              ]
+            }
+          },
+          "coverage": [
+            {
+              "phase": "startup",
+              "scripts": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 10374,
+                  "newlyUsed": 10374
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 10374
+                }
+              ]
+            },
+            {
+              "phase": "filter",
+              "scripts": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 11717,
+                  "newlyUsed": 1343
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 11717
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "domContentLoaded": 250.59999999962747,
+            "responseEnd": 94.09999999962747,
+            "transferBytes": 1192
+          },
+          "history": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.10587500000019645
+            },
+            {
+              "path": "/market.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.12525000000005093
+            },
+            {
+              "path": "/assets/page-ef70dbb8.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 5676,
+              "elapsedMs": 0.06562499999972715
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1049,
+              "elapsedMs": 0.4179999999996653
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 921,
+              "elapsedMs": 0.2450420000000122
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 921,
+              "elapsedMs": 0.22704099999964455
+            }
+          ]
+        },
+        {
+          "schema": 1,
+          "buildId": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020",
+          "variant": "split",
+          "scenario": "mobile-filter",
+          "sample": 2,
+          "browserVersion": "141.0.7390.37",
+          "durations": {
+            "startup": 354.90000000037253,
+            "filter": 97.79999999981374
+          },
+          "resources": [
+            {
+              "name": "market.css",
+              "kind": "style",
+              "phase": "startup",
+              "startMs": 97.40000000037253,
+              "durationMs": 103.79999999981374,
+              "transferBytes": 1192,
+              "encodedBytes": 892,
+              "decodedBytes": 2085,
+              "cached": false
+            },
+            {
+              "name": "assets/page-ef70dbb8.js",
+              "kind": "script",
+              "phase": "startup",
+              "startMs": 97.90000000037253,
+              "durationMs": 135.40000000037253,
+              "transferBytes": 5976,
+              "encodedBytes": 5676,
+              "decodedBytes": 17523,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 248.80000000074506,
+              "durationMs": 98.5,
+              "transferBytes": 1349,
+              "encodedBytes": 1049,
+              "decodedBytes": 5895,
+              "cached": false
+            },
+            {
+              "name": "favicon.ico",
+              "kind": "other",
+              "phase": "startup",
+              "startMs": 280.20000000018626,
+              "durationMs": 0.40000000037252903,
+              "transferBytes": 0,
+              "encodedBytes": 0,
+              "decodedBytes": 0,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "startup",
+              "startMs": 418.20000000018626,
+              "durationMs": 52,
+              "transferBytes": 0,
+              "encodedBytes": 0,
+              "decodedBytes": 0,
+              "cached": false
+            },
+            {
+              "name": "api/catalog",
+              "kind": "data",
+              "phase": "filter",
+              "startMs": 460.80000000074506,
+              "durationMs": 93.69999999925494,
+              "transferBytes": 1221,
+              "encodedBytes": 921,
+              "decodedBytes": 6010,
+              "cached": false
+            }
+          ],
+          "grouped": {
+            "startup": {
+              "requests": 5,
+              "scriptDecodedBytes": 17523,
+              "scriptTransferBytes": 5976,
+              "transferBytes": 8517,
+              "dataTransferBytes": 1349,
+              "cacheHits": 0,
+              "scripts": [
+                "assets/page-ef70dbb8.js"
+              ]
+            },
+            "filter": {
+              "requests": 1,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 1221,
+              "dataTransferBytes": 1221,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "stream": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "detail": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            },
+            "compare": {
+              "requests": 0,
+              "scriptDecodedBytes": 0,
+              "scriptTransferBytes": 0,
+              "transferBytes": 0,
+              "dataTransferBytes": 0,
+              "cacheHits": 0,
+              "scripts": []
+            }
+          },
+          "longTasks": {
+            "startup": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "filter": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "stream": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "detail": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            },
+            "compare": {
+              "count": 0,
+              "blockingMs": 0,
+              "maxMs": 0
+            }
+          },
+          "observed": {
+            "initial": {
+              "count": 1090,
+              "ids": [
+                "OP-01199",
+                "OP-01198",
+                "OP-01197",
+                "OP-01196",
+                "OP-01195",
+                "OP-01194",
+                "OP-01193",
+                "OP-01192",
+                "OP-01191",
+                "OP-01190",
+                "OP-01188",
+                "OP-01187",
+                "OP-01186",
+                "OP-01185",
+                "OP-01184",
+                "OP-01183",
+                "OP-01182",
+                "OP-01181",
+                "OP-01180",
+                "OP-01179",
+                "OP-01177",
+                "OP-01176",
+                "OP-01175",
+                "OP-01174",
+                "OP-01173",
+                "OP-01172",
+                "OP-01171",
+                "OP-01170",
+                "OP-01169",
+                "OP-01168"
+              ]
+            },
+            "filtered": {
+              "count": 273,
+              "ids": [
+                "OP-01199",
+                "OP-01195",
+                "OP-01191",
+                "OP-01187",
+                "OP-01183",
+                "OP-01179",
+                "OP-01175",
+                "OP-01171",
+                "OP-01163",
+                "OP-01159",
+                "OP-01155",
+                "OP-01151",
+                "OP-01147",
+                "OP-01143",
+                "OP-01139",
+                "OP-01135",
+                "OP-01131",
+                "OP-01127",
+                "OP-01119",
+                "OP-01115",
+                "OP-01111",
+                "OP-01107",
+                "OP-01103",
+                "OP-01099",
+                "OP-01095",
+                "OP-01091",
+                "OP-01087",
+                "OP-01083",
+                "OP-01075",
+                "OP-01071"
+              ]
+            }
+          },
+          "coverage": [
+            {
+              "phase": "startup",
+              "scripts": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 10374,
+                  "newlyUsed": 10374
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 10374
+                }
+              ]
+            },
+            {
+              "phase": "filter",
+              "scripts": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "cumulativeUsed": 11717,
+                  "newlyUsed": 1343
+                }
+              ],
+              "cumulative": [
+                {
+                  "name": "assets/page-ef70dbb8.js",
+                  "sourceCodeUnits": 17182,
+                  "used": 11717
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "domContentLoaded": 248.80000000074506,
+            "responseEnd": 94.30000000074506,
+            "transferBytes": 1192
+          },
+          "history": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.12458299999980227
+            },
+            {
+              "path": "/market.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 892,
+              "elapsedMs": 0.10054200000013225
+            },
+            {
+              "path": "/assets/page-ef70dbb8.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 5676,
+              "elapsedMs": 0.0553330000002461
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1049,
+              "elapsedMs": 0.32670800000050804
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 921,
+              "elapsedMs": 0.29466599999977916
+            },
+            {
+              "path": "/api/catalog",
+              "method": "GET",
+              "status": 200,
+              "bytes": 921,
+              "elapsedMs": 0.24441699999988487
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "baseline": "a8d1a1c4789a5432cd5ef28eb6dfb299cc085e77c25b63f1d329f5d270be03f5",
+    "candidate": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020",
+    "initialGzipDelta": -1087,
+    "totalScriptDelta": -70,
+    "differences": [
+      {
+        "name": "desk-browse",
+        "p90Delta": {
+          "startupMs": 2.7000000001862645,
+          "filterMs": 1.900000000372529,
+          "detailMs": 1.7999999998137355,
+          "compareMs": 17.600000000558794,
+          "startupTransferBytes": -1090,
+          "blockingMs": 0
+        }
+      },
+      {
+        "name": "mobile-filter",
+        "p90Delta": {
+          "startupMs": -3.900000000372529,
+          "filterMs": 0.5,
+          "startupTransferBytes": -1090,
+          "blockingMs": 0
+        }
+      }
+    ]
+  },
+  "passed": true
+}

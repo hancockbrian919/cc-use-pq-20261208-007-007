@@ -3,7 +3,7 @@ import {promises as fs} from 'node:fs';
 import path from 'node:path';
 import {gzipSync} from 'node:zlib';
 import {setTimeout as delay} from 'node:timers/promises';
-import {generateOrders, orderDetail} from '../market/catalog.js';
+import {generateOrders, orderDetail, queryCatalogPage} from '../market/catalog.js';
 import {readBuild} from '../build/artifacts.js';
 
 const mimeTypes = {
@@ -34,9 +34,14 @@ function send(response, status, type, body, cache = 'no-store', extra = {}) {
   response.end(body);
 }
 
-function json(response, status, value) {
-  send(response, status, 'application/json; charset=utf-8',
-    Buffer.from(JSON.stringify(value)));
+function json(response, status, value, request = null) {
+  const body = Buffer.from(JSON.stringify(value));
+  if (request && acceptsGzip(request)) {
+    send(response, status, 'application/json; charset=utf-8', gzipSync(body, {level: 6}),
+      'no-store', {'Content-Encoding': 'gzip'});
+    return;
+  }
+  send(response, status, 'application/json; charset=utf-8', body);
 }
 
 export async function serveBuild(root, scenario) {
@@ -88,19 +93,37 @@ export async function serveBuild(root, scenario) {
         send(response, 405, 'text/plain', Buffer.from('Method not allowed'), 'no-store', {Allow: 'GET'});
         return;
       }
+      if (pathname === '/api/catalog') {
+        const params = new URL(request.url, 'http://127.0.0.1').searchParams;
+        const page = Number(params.get('page') ?? '0');
+        const pageSize = Number(params.get('pageSize') ?? '30');
+        const result = queryCatalogPage(orders, {
+          sector: params.get('sector') ?? '',
+          skill: params.get('skill') ?? '',
+          text: params.get('text') ?? '',
+          sort: params.get('sort') ?? 'recent',
+          maxDuration: params.get('maxDuration') ?? '',
+          availableOnly: params.get('availableOnly') !== 'false',
+        }, page, pageSize);
+        // JSON has no Infinity; the HTTP boundary represents an open duration cap as null.
+        result.query.maxDuration = Number.isFinite(result.query.maxDuration)
+          ? result.query.maxDuration : null;
+        json(response, 200, result, request);
+        return;
+      }
       if (pathname === '/api/orders') {
-        json(response, 200, orders);
+        json(response, 200, orders, request);
         return;
       }
       if (pathname.startsWith('/api/orders/')) {
         const id = decodeURIComponent(pathname.slice('/api/orders/'.length));
         const order = byId.get(id);
         if (!order) {
-          json(response, 404, {error: 'order not found'});
+          json(response, 404, {error: 'order not found'}, request);
           return;
         }
         if (scenario.detailDelayMs) await delay(scenario.detailDelayMs);
-        json(response, 200, orderDetail(order));
+        json(response, 200, orderDetail(order), request);
         return;
       }
       if (pathname === '/favicon.ico') {

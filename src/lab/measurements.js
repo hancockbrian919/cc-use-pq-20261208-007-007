@@ -1,4 +1,4 @@
-const phases = ['startup', 'filter', 'detail', 'compare'];
+const phases = ['startup', 'filter', 'stream', 'detail', 'compare'];
 
 export function phaseOf(startTime, boundaries) {
   let phase = 'startup';
@@ -21,7 +21,8 @@ export function classifyResources(raw, origin, manifest, boundaries) {
     if (url.origin !== origin) throw new Error('ineligible external resource');
     const name = url.pathname.replace(/^\//, '');
     const asset = manifest.assets[name];
-    const kind = asset?.type ?? (name.startsWith('api/orders') ? 'data' : 'other');
+    const isDataApi = name.startsWith('api/orders') || name === 'api/catalog';
+    const kind = asset?.type ?? (isDataApi ? 'data' : 'other');
     const record = {
       name,
       kind,

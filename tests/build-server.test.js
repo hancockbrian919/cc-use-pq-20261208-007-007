@@ -9,6 +9,7 @@ import {buildMarket, readBuild, buildSummary, validateManifest, entryClosure,
   lazyAssets, hash} from '../src/build/artifacts.js';
 import {serveBuild} from '../src/lab/server.js';
 import {validateScenario, validateScenarios} from '../src/lab/scenarios.js';
+import {selectOrders} from '../src/market/catalog.js';
 
 let root;
 let split;
@@ -128,6 +129,56 @@ test('loopback server serves compressed and uncompressed build assets and exact 
     assert.ok(detailRequest.finishedMs - detailRequest.startedMs >= 20);
     assert.equal(detailRequest.status, 200);
     assert.equal(detailRequest.bytes, detail.body.length);
+  } finally {
+    await server.close();
+  }
+});
+
+test('catalog query API filters and sorts the whole catalog, pages and compresses JSON', async () => {
+  const server = await serveBuild(path.join(root, 'split'), scenario);
+  try {
+    const query = {sector: 'industry', maxDuration: '19', sort: 'amount'};
+    const expected = selectOrders(server.orders, query);
+    const url = server.origin + '/api/catalog?' + new URLSearchParams({
+      ...query, page: '0', pageSize: '30',
+    }).toString();
+    const plain = await request(url);
+    assert.equal(plain.status, 200);
+    assert.equal(plain.headers['content-encoding'], undefined);
+    const body = JSON.parse(plain.body);
+    assert.equal(body.count, expected.length);
+    assert.equal(body.pages, Math.ceil(expected.length / 30));
+    assert.equal(body.page, 0);
+    assert.deepEqual(body.rows.map(order => order.id), expected.slice(0, 30).map(order => order.id));
+    assert.equal(body.summary.count, expected.length);
+    assert.equal(body.summary.totalAmount, expected.reduce((sum, order) => sum + order.amount, 0));
+    assert.equal(body.query.maxDuration, 19);
+
+    const gz = await request(url, {headers: {'accept-encoding': 'gzip'}});
+    assert.equal(gz.status, 200);
+    assert.equal(gz.headers['content-encoding'], 'gzip');
+    assert.deepEqual(JSON.parse(gunzipSync(gz.body)), body);
+
+    // Paging over the full default catalog (58 available of 64 -> two pages).
+    const allExpected = selectOrders(server.orders, {});
+    assert.equal(allExpected.length, 58);
+    const pageZero = JSON.parse((await request(server.origin + '/api/catalog?page=0')).body);
+    assert.equal(pageZero.page, 0);
+    assert.deepEqual(pageZero.rows.map(order => order.id), allExpected.slice(0, 30).map(order => order.id));
+    const pageTwo = JSON.parse((await request(server.origin + '/api/catalog?page=1')).body);
+    assert.equal(pageTwo.page, 1);
+    assert.equal(pageTwo.pages, 2);
+    assert.deepEqual(pageTwo.rows.map(order => order.id), allExpected.slice(30, 60).map(order => order.id));
+
+    // An out-of-range page is clamped by the server while keeping the same filter.
+    const last = JSON.parse((await request(server.origin + '/api/catalog?page=999')).body);
+    assert.equal(last.page, last.pages - 1);
+    assert.equal(last.count, server.orders.filter(order => order.available).length);
+
+    const bad = await request(server.origin + '/api/catalog?maxDuration=0');
+    assert.equal(bad.status, 400);
+    const historyPaths = server.history.map(item => item.path);
+    assert.ok(historyPaths.some(item => item.startsWith('/api/catalog')));
   } finally {
     await server.close();
   }

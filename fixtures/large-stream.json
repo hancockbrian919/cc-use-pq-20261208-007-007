@@ -1,0 +1,53 @@
+{
+  "budgets": {
+    "initialGzipBytes": 16000,
+    "totalScriptBytes": 60000,
+    "startupMs": 8000,
+    "filterMs": 1500,
+    "streamMs": 4000,
+    "streamLastMs": 500,
+    "detailMs": 3000,
+    "compareMs": 1200,
+    "startupTransferBytes": 700000,
+    "blockingMs": 400
+  },
+  "scenarios": [
+    {
+      "name": "stream-small",
+      "orderCount": 240,
+      "actions": ["stream"],
+      "latencyMs": 20,
+      "bandwidthKbps": 5000,
+      "cpuRate": 5,
+      "viewport": {"width": 390, "height": 844},
+      "samples": 2,
+      "debounceMs": 120,
+      "streamGapMs": 45,
+      "streamPageTurns": 3
+    },
+    {
+      "name": "stream-near-limit",
+      "orderCount": 12000,
+      "actions": ["stream"],
+      "latencyMs": 20,
+      "bandwidthKbps": 5000,
+      "cpuRate": 5,
+      "viewport": {"width": 390, "height": 844},
+      "samples": 2,
+      "debounceMs": 120,
+      "streamGapMs": 45,
+      "streamPageTurns": 3
+    },
+    {
+      "name": "first-screen-10k",
+      "orderCount": 10000,
+      "sector": "",
+      "actions": ["filter"],
+      "latencyMs": 20,
+      "bandwidthKbps": 5000,
+      "cpuRate": 5,
+      "viewport": {"width": 390, "height": 844},
+      "samples": 1
+    }
+  ]
+}

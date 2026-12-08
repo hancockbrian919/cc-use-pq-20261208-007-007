@@ -9,7 +9,8 @@
   "scripts": {
     "build": "node src/cli.js build",
     "test": "node --test --test-concurrency=1 tests/*.test.js",
-    "acceptance": "node src/cli.js audit"
+    "acceptance": "node src/cli.js audit",
+    "audit:large": "node src/cli.js audit --variant split --config fixtures/large-stream.json"
   },
   "dependencies": {
     "playwright-core": "1.56.0",

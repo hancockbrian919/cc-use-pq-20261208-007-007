@@ -1,0 +1,14 @@
+Opportunity pool browser performance audit
+
+split db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020
+PASS
+  PASS initialGzipBytes 5676.00 / 16000 bytes
+  PASS totalScriptBytes 21382.00 / 60000 bytes
+Scenario mobile-detail (Chromium 141.0.7390.37)
+  PASS startupMs 192.40 / 5500 ms
+  PASS filterMs 54.60 / 700 ms
+  PASS detailMs 58.00 / 3000 ms
+  PASS compareMs 14.50 / 1200 ms
+  PASS startupTransferBytes 9718.00 / 700000 bytes
+  PASS blockingMs 0.00 / 700 ms
+

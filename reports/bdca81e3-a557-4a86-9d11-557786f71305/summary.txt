@@ -1,0 +1,24 @@
+Opportunity pool browser performance audit
+
+split db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020
+PASS
+  PASS initialGzipBytes 5676.00 / 16000 bytes
+  PASS totalScriptBytes 21382.00 / 60000 bytes
+Scenario stream-small (Chromium 141.0.7390.37)
+  PASS startupMs 291.00 / 8000 ms
+  PASS streamMs 1273.00 / 4000 ms
+  PASS streamLastMs 29.20 / 500 ms
+  PASS startupTransferBytes 9691.00 / 700000 bytes
+  PASS blockingMs 50.00 / 400 ms
+Scenario stream-near-limit (Chromium 141.0.7390.37)
+  PASS startupMs 314.70 / 8000 ms
+  PASS streamMs 1111.70 / 4000 ms
+  PASS streamLastMs 29.50 / 500 ms
+  PASS startupTransferBytes 9717.00 / 700000 bytes
+  PASS blockingMs 49.00 / 400 ms
+Scenario first-screen-10k (Chromium 141.0.7390.37)
+  PASS startupMs 238.00 / 8000 ms
+  PASS filterMs 30.70 / 1500 ms
+  PASS startupTransferBytes 11064.00 / 700000 bytes
+  PASS blockingMs 17.00 / 400 ms
+

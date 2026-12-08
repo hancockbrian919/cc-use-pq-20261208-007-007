@@ -1,0 +1,51 @@
+Opportunity pool browser performance audit
+
+single a8d1a1c4789a5432cd5ef28eb6dfb299cc085e77c25b63f1d329f5d270be03f5
+PASS
+  PASS initialGzipBytes 6763.00 / 16000 bytes
+  PASS totalScriptBytes 21452.00 / 60000 bytes
+Scenario desk-browse (Chromium 141.0.7390.37)
+  PASS startupMs 113.90 / 5500 ms
+  PASS filterMs 27.80 / 700 ms
+  PASS detailMs 27.90 / 3000 ms
+  PASS compareMs 0.30 / 1200 ms
+  PASS startupTransferBytes 11972.00 / 700000 bytes
+  PASS blockingMs 0.00 / 700 ms
+Scenario mobile-filter (Chromium 141.0.7390.37)
+  PASS startupMs 358.80 / 5500 ms
+  PASS filterMs 102.60 / 700 ms
+  PASS startupTransferBytes 10799.00 / 700000 bytes
+  PASS blockingMs 0.00 / 700 ms
+
+split db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020
+PASS
+  PASS initialGzipBytes 5676.00 / 16000 bytes
+  PASS totalScriptBytes 21382.00 / 60000 bytes
+Scenario desk-browse (Chromium 141.0.7390.37)
+  PASS startupMs 116.60 / 5500 ms
+  PASS filterMs 29.70 / 700 ms
+  PASS detailMs 29.70 / 3000 ms
+  PASS compareMs 17.90 / 1200 ms
+  PASS startupTransferBytes 10882.00 / 700000 bytes
+  PASS blockingMs 0.00 / 700 ms
+Scenario mobile-filter (Chromium 141.0.7390.37)
+  PASS startupMs 354.90 / 5500 ms
+  PASS filterMs 103.10 / 700 ms
+  PASS startupTransferBytes 9709.00 / 700000 bytes
+  PASS blockingMs 0.00 / 700 ms
+
+Candidate minus baseline
+Initial gzip bytes: -1087
+Total script bytes: -70
+desk-browse
+  startupMs 2.70
+  filterMs 1.90
+  detailMs 1.80
+  compareMs 17.60
+  startupTransferBytes -1090.00
+  blockingMs 0.00
+mobile-filter
+  startupMs -3.90
+  filterMs 0.50
+  startupTransferBytes -1090.00
+  blockingMs 0.00

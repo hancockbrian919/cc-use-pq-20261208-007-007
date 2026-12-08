@@ -1,0 +1,44 @@
+Continuous-input Chromium comparison (same scripted inputs, fixed CPU/viewport per scenario)
+
+Baseline  split 4159c0a7d2aa @ /tmp/market-baseline/dist/split
+Candidate split db17606cbced @ /workspace/dist/split
+
+Scenario stream-small (240 orders, CPU x5, viewport 390x844)
+  metric                         baseline -> candidate (p90 / max)
+  first-screen transfer bytes          10993 ->       9691
+  startup ms                             220 ->      383.8
+  total blocking ms                        1 ->        131
+  stream-phase blocking ms                 0 ->          0
+  max long task ms                        51 ->        152
+  stream sequence ms                  1701.3 ->     1050.5
+  last-op to visible ms (p90)           51.9 ->       30.6
+  last-op to visible ms (max)           51.9 ->       30.6
+  delta last-op p90: -21.3 ms; delta transfer p90: -1302 bytes; delta blocking p90: 130 ms
+  candidate controller builds: true
+
+Scenario stream-near-limit (12000 orders, CPU x5, viewport 390x844)
+  metric                         baseline -> candidate (p90 / max)
+  first-screen transfer bytes         186667 ->       9717
+  startup ms                           559.4 ->      206.9
+  total blocking ms                        0 ->          0
+  stream-phase blocking ms                 0 ->          0
+  max long task ms                         0 ->          0
+  stream sequence ms                  1753.8 ->     1023.6
+  last-op to visible ms (p90)           54.4 ->       33.5
+  last-op to visible ms (max)           54.4 ->       33.5
+  delta last-op p90: -20.9 ms; delta transfer p90: -176950 bytes; delta blocking p90: 0 ms
+  candidate controller builds: true
+
+Scenario first-screen-10k (10000 orders, CPU x5, viewport 390x844)
+  metric                         baseline -> candidate (p90 / max)
+  first-screen transfer bytes         156762 ->      11064
+  startup ms                           532.9 ->      201.4
+  total blocking ms                        4 ->          0
+  stream-phase blocking ms                 0 ->          0
+  max long task ms                        54 ->          0
+  stream sequence ms                    null ->       null
+  last-op to visible ms (p90)           null ->       null
+  last-op to visible ms (max)           null ->       null
+  delta transfer p90: -145698 bytes; delta blocking p90: -4 ms
+  candidate controller builds: false
+

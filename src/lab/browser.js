@@ -4,6 +4,7 @@ import {selectOrders} from '../market/catalog.js';
 import {serveBuild} from './server.js';
 import {CoverageRecorder, validateCoverage} from './coverage.js';
 import {buildMeasurement} from './measurements.js';
+import {runStreamSequence, inputRecorderInit} from './stream.js';
 
 export const chromiumPath = '/ms-playwright/chromium-1194/chrome-linux/chrome';
 
@@ -77,6 +78,10 @@ async function configurePage(context, page, scenario) {
       }
     }).observe({type: 'longtask', buffered: true});
   });
+  await page.addInitScript(inputRecorderInit);
+  await page.addInitScript(config => {
+    window.__MARKET_LAB_CONFIG__ = config;
+  }, {debounceMs: scenario.debounceMs});
   return session;
 }
 
@@ -117,7 +122,15 @@ export async function executeSample(browser, root, scenario, sample) {
     page.setDefaultTimeout(12000);
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
-    page.on('requestfailed', request => errors.push(request.url() + ': ' + request.failure()?.errorText));
+    page.on('requestfailed', request => {
+      const failureText = request.failure()?.errorText ?? '';
+      // The CatalogController cancels superseded in-flight catalog queries with
+      // AbortController; Chromium reports those deliberate cancellations as
+      // ERR_ABORTED. They are part of the last-input-wins contract and are
+      // covered by the controller generation tests, not browser failures.
+      if (/aborted/i.test(failureText) && request.url().startsWith(server.origin)) return;
+      errors.push(request.url() + ': ' + failureText);
+    });
     const session = await configurePage(context, page, scenario);
     const recorder = new CoverageRecorder(session, server.origin, server.manifest);
     await recorder.start();
@@ -133,6 +146,12 @@ export async function executeSample(browser, root, scenario, sample) {
     const coverage = [await recorder.capture('startup')];
     for (const action of scenario.actions) {
       if (action === 'filter') observed.filtered = await runFilter(page, scenario, server.orders);
+      if (action === 'stream') {
+        observed.stream = await runStreamSequence(page, scenario, server.orders);
+        // The stream ends on one committed page of its final valid query; expose
+        // that page in the classic observation contract for report verification.
+        observed.filtered = {count: observed.stream.count, ids: observed.stream.ids};
+      }
       if (action === 'detail') observed.detailId = await runDetail(page, observed.filtered);
       if (action === 'compare') observed.comparisonIds = await runComparison(page, observed.filtered);
       coverage.push(await recorder.capture(action));

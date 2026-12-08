@@ -1,0 +1,316 @@
+{
+  "schema": 1,
+  "createdAt": "2026-12-08T13:26:50.157Z",
+  "baseline": {
+    "root": "/tmp/market-baseline/dist/split",
+    "id": "4159c0a7d2aadb6e57776c04074e5b8986607e0b60ea3b56d28aec2455cc091e",
+    "variant": "split"
+  },
+  "candidate": {
+    "root": "/workspace/dist/split",
+    "id": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020",
+    "variant": "split"
+  },
+  "scenarios": [
+    {
+      "name": "stream-small",
+      "orderCount": 240,
+      "cpuRate": 5,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "actions": [
+        "stream"
+      ],
+      "baseline": {
+        "samples": 2,
+        "startupTransferBytesP90": 10993,
+        "startupMsP90": 220,
+        "totalBlockingMsP90": 1,
+        "streamBlockingMsP90": 0,
+        "maxLongTaskMsMax": 51,
+        "streamMsP90": 1701.3,
+        "streamLastMsP90": 51.9,
+        "streamLastMsMax": 51.9,
+        "streamControllerAll": false
+      },
+      "candidate": {
+        "samples": 2,
+        "startupTransferBytesP90": 9691,
+        "startupMsP90": 383.8,
+        "totalBlockingMsP90": 131,
+        "streamBlockingMsP90": 0,
+        "maxLongTaskMsMax": 152,
+        "streamMsP90": 1050.5,
+        "streamLastMsP90": 30.6,
+        "streamLastMsMax": 30.6,
+        "streamControllerAll": true
+      },
+      "p90Delta": {
+        "samples": 0,
+        "startupTransferBytesP90": -1302,
+        "startupMsP90": 163.8,
+        "totalBlockingMsP90": 130,
+        "streamBlockingMsP90": 0,
+        "maxLongTaskMsMax": 101,
+        "streamMsP90": -650.8,
+        "streamLastMsP90": -21.3,
+        "streamLastMsMax": -21.3
+      }
+    },
+    {
+      "name": "stream-near-limit",
+      "orderCount": 12000,
+      "cpuRate": 5,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "actions": [
+        "stream"
+      ],
+      "baseline": {
+        "samples": 2,
+        "startupTransferBytesP90": 186667,
+        "startupMsP90": 559.4,
+        "totalBlockingMsP90": 0,
+        "streamBlockingMsP90": 0,
+        "maxLongTaskMsMax": 0,
+        "streamMsP90": 1753.8,
+        "streamLastMsP90": 54.4,
+        "streamLastMsMax": 54.4,
+        "streamControllerAll": false
+      },
+      "candidate": {
+        "samples": 2,
+        "startupTransferBytesP90": 9717,
+        "startupMsP90": 206.9,
+        "totalBlockingMsP90": 0,
+        "streamBlockingMsP90": 0,
+        "maxLongTaskMsMax": 0,
+        "streamMsP90": 1023.6,
+        "streamLastMsP90": 33.5,
+        "streamLastMsMax": 33.5,
+        "streamControllerAll": true
+      },
+      "p90Delta": {
+        "samples": 0,
+        "startupTransferBytesP90": -176950,
+        "startupMsP90": -352.5,
+        "totalBlockingMsP90": 0,
+        "streamBlockingMsP90": 0,
+        "maxLongTaskMsMax": 0,
+        "streamMsP90": -730.2,
+        "streamLastMsP90": -20.9,
+        "streamLastMsMax": -20.9
+      }
+    },
+    {
+      "name": "first-screen-10k",
+      "orderCount": 10000,
+      "cpuRate": 5,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "actions": [
+        "filter"
+      ],
+      "baseline": {
+        "samples": 1,
+        "startupTransferBytesP90": 156762,
+        "startupMsP90": 532.9,
+        "totalBlockingMsP90": 4,
+        "streamBlockingMsP90": 0,
+        "maxLongTaskMsMax": 54,
+        "streamMsP90": null,
+        "streamLastMsP90": null,
+        "streamLastMsMax": null,
+        "streamControllerAll": false
+      },
+      "candidate": {
+        "samples": 1,
+        "startupTransferBytesP90": 11064,
+        "startupMsP90": 201.4,
+        "totalBlockingMsP90": 0,
+        "streamBlockingMsP90": 0,
+        "maxLongTaskMsMax": 0,
+        "streamMsP90": null,
+        "streamLastMsP90": null,
+        "streamLastMsMax": null,
+        "streamControllerAll": false
+      },
+      "p90Delta": {
+        "samples": 0,
+        "startupTransferBytesP90": -145698,
+        "startupMsP90": -331.5,
+        "totalBlockingMsP90": -4,
+        "streamBlockingMsP90": 0,
+        "maxLongTaskMsMax": -54
+      }
+    }
+  ],
+  "runs": [
+    {
+      "scenario": "stream-small",
+      "sample": 1,
+      "baseline": {
+        "buildId": "4159c0a7d2aadb6e57776c04074e5b8986607e0b60ea3b56d28aec2455cc091e",
+        "variant": "split",
+        "startupMs": 218.6,
+        "startupTransferBytes": 10993,
+        "totalBlockingMs": 0,
+        "streamBlockingMs": 0,
+        "filterBlockingMs": 0,
+        "maxLongTaskMs": 0,
+        "streamMs": 1701.3,
+        "streamLastMs": 51.9,
+        "streamController": false,
+        "resultCount": 94
+      },
+      "candidate": {
+        "buildId": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020",
+        "variant": "split",
+        "startupMs": 383.8,
+        "startupTransferBytes": 9691,
+        "totalBlockingMs": 131,
+        "streamBlockingMs": 0,
+        "filterBlockingMs": 0,
+        "maxLongTaskMs": 152,
+        "streamMs": 1050.5,
+        "streamLastMs": 30.6,
+        "streamController": true,
+        "resultCount": 94
+      }
+    },
+    {
+      "scenario": "stream-small",
+      "sample": 2,
+      "baseline": {
+        "buildId": "4159c0a7d2aadb6e57776c04074e5b8986607e0b60ea3b56d28aec2455cc091e",
+        "variant": "split",
+        "startupMs": 220,
+        "startupTransferBytes": 10993,
+        "totalBlockingMs": 1,
+        "streamBlockingMs": 0,
+        "filterBlockingMs": 0,
+        "maxLongTaskMs": 51,
+        "streamMs": 1406.8,
+        "streamLastMs": 34,
+        "streamController": false,
+        "resultCount": 94
+      },
+      "candidate": {
+        "buildId": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020",
+        "variant": "split",
+        "startupMs": 203.2,
+        "startupTransferBytes": 9691,
+        "totalBlockingMs": 0,
+        "streamBlockingMs": 0,
+        "filterBlockingMs": 0,
+        "maxLongTaskMs": 0,
+        "streamMs": 1023.2,
+        "streamLastMs": 28.2,
+        "streamController": true,
+        "resultCount": 94
+      }
+    },
+    {
+      "scenario": "stream-near-limit",
+      "sample": 1,
+      "baseline": {
+        "buildId": "4159c0a7d2aadb6e57776c04074e5b8986607e0b60ea3b56d28aec2455cc091e",
+        "variant": "split",
+        "startupMs": 559.4,
+        "startupTransferBytes": 186667,
+        "totalBlockingMs": 0,
+        "streamBlockingMs": 0,
+        "filterBlockingMs": 0,
+        "maxLongTaskMs": 0,
+        "streamMs": 1686.1,
+        "streamLastMs": 48.4,
+        "streamController": false,
+        "resultCount": 4727
+      },
+      "candidate": {
+        "buildId": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020",
+        "variant": "split",
+        "startupMs": 203.3,
+        "startupTransferBytes": 9717,
+        "totalBlockingMs": 0,
+        "streamBlockingMs": 0,
+        "filterBlockingMs": 0,
+        "maxLongTaskMs": 0,
+        "streamMs": 1015.5,
+        "streamLastMs": 27.8,
+        "streamController": true,
+        "resultCount": 4727
+      }
+    },
+    {
+      "scenario": "stream-near-limit",
+      "sample": 2,
+      "baseline": {
+        "buildId": "4159c0a7d2aadb6e57776c04074e5b8986607e0b60ea3b56d28aec2455cc091e",
+        "variant": "split",
+        "startupMs": 549.2,
+        "startupTransferBytes": 186667,
+        "totalBlockingMs": 0,
+        "streamBlockingMs": 0,
+        "filterBlockingMs": 0,
+        "maxLongTaskMs": 0,
+        "streamMs": 1753.8,
+        "streamLastMs": 54.4,
+        "streamController": false,
+        "resultCount": 4727
+      },
+      "candidate": {
+        "buildId": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020",
+        "variant": "split",
+        "startupMs": 206.9,
+        "startupTransferBytes": 9717,
+        "totalBlockingMs": 0,
+        "streamBlockingMs": 0,
+        "filterBlockingMs": 0,
+        "maxLongTaskMs": 0,
+        "streamMs": 1023.6,
+        "streamLastMs": 33.5,
+        "streamController": true,
+        "resultCount": 4727
+      }
+    },
+    {
+      "scenario": "first-screen-10k",
+      "sample": 1,
+      "baseline": {
+        "buildId": "4159c0a7d2aadb6e57776c04074e5b8986607e0b60ea3b56d28aec2455cc091e",
+        "variant": "split",
+        "startupMs": 532.9,
+        "startupTransferBytes": 156762,
+        "totalBlockingMs": 4,
+        "streamBlockingMs": 0,
+        "filterBlockingMs": 0,
+        "maxLongTaskMs": 54,
+        "streamMs": null,
+        "streamLastMs": null,
+        "streamController": null,
+        "resultCount": 9090
+      },
+      "candidate": {
+        "buildId": "db17606cbced618cba42b43a3b175d5a97c6c21a389d09e20c939244058ab020",
+        "variant": "split",
+        "startupMs": 201.4,
+        "startupTransferBytes": 11064,
+        "totalBlockingMs": 0,
+        "streamBlockingMs": 0,
+        "filterBlockingMs": 0,
+        "maxLongTaskMs": 0,
+        "streamMs": null,
+        "streamLastMs": null,
+        "streamController": null,
+        "resultCount": 9090
+      }
+    }
+  ]
+}

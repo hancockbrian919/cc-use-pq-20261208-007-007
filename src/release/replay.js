@@ -15,18 +15,38 @@ function assertEqual(actual, expected, message) {
 function checkMeasurement(measurement, scenario, manifest) {
   validateCoverage(measurement.coverage, manifest, scenario.actions);
   const data = measurement.observed;
-  if (!data || !data.initial || !data.filtered ||
-      !Array.isArray(data.initial.ids) || !Array.isArray(data.filtered.ids)) {
+  if (!data || !data.initial || !Array.isArray(data.initial.ids)) {
     throw new Error('incomplete browser observations');
   }
-  for (const list of [data.initial, data.filtered]) {
+  const lists = [data.initial];
+  if (scenario.actions.includes('filter')) {
+    if (!data.filtered || !Array.isArray(data.filtered.ids)) {
+      throw new Error('incomplete filter observations');
+    }
+    lists.push(data.filtered);
+  }
+  if (scenario.actions.includes('stream')) {
+    const stream = data.stream;
+    if (!stream || !Array.isArray(stream.ids) ||
+        typeof stream.lastLatencyMs !== 'number' || !Number.isFinite(stream.lastLatencyMs) ||
+        !Array.isArray(stream.pageTurns) || !stream.comparison) {
+      throw new Error('incomplete stream observations');
+    }
+    if (stream.controller !== true) throw new Error('stream workload ran without the controller build');
+    if (stream.comparison.tableRows !== 2 || stream.comparison.selectionCount !== 1) {
+      throw new Error('stream selection comparison evidence mismatch');
+    }
+    lists.push(stream);
+    if (data.filtered) lists.push(data.filtered);
+  }
+  for (const list of lists) {
     if (!Number.isInteger(list.count) || list.count < list.ids.length ||
         list.ids.length !== Math.min(list.count, 30) ||
         list.count > scenario.orderCount || new Set(list.ids).size !== list.ids.length) {
       throw new Error('inconsistent browser order count');
     }
   }
-  if (scenario.actions.includes('detail') && data.detailId !== data.filtered.ids[0]) {
+  if (scenario.actions.includes('detail') && data.detailId !== data.filtered?.ids[0]) {
     throw new Error('detail observation mismatch');
   }
   if (scenario.actions.includes('compare')) {

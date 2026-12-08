@@ -83,6 +83,8 @@ export function normalizeQuery(input = {}) {
   };
 }
 
+export const PAGE_SIZE = 30;
+
 export function selectOrders(orders, rawQuery) {
   const query = normalizeQuery(rawQuery);
   const filtered = orders.filter(order => {
@@ -100,6 +102,39 @@ export function selectOrders(orders, rawQuery) {
     duration: (a, b) => a.duration - b.duration,
   }[query.sort];
   return filtered.sort((a, b) => compare(a, b) || a.id.localeCompare(b.id));
+}
+
+// Full-catalog filtering, sorting and summary followed by one page slice.
+// The same pure rules back the lab query API and the synchronous state tests;
+// paging never filters only the currently rendered page.
+export function queryCatalogPage(orders, rawQuery, page = 0, pageSize = PAGE_SIZE) {
+  const query = normalizeQuery(rawQuery);
+  if (!Number.isSafeInteger(page) || page < 0) throw new RangeError('invalid page');
+  if (!Number.isSafeInteger(pageSize) || pageSize < 1 || pageSize > 200) {
+    throw new RangeError('invalid page size');
+  }
+  const matches = selectOrders(orders, query);
+  const pages = Math.ceil(matches.length / pageSize);
+  const safePage = Math.min(page, Math.max(0, pages - 1));
+  const start = safePage * pageSize;
+  return {
+    query,
+    requestedPage: page,
+    page: safePage,
+    pageSize,
+    pages,
+    count: matches.length,
+    summary: summarizeOrders(matches),
+    rows: matches.slice(start, start + pageSize),
+  };
+}
+
+export function queryKey(query) {
+  const maxDuration = Number.isFinite(query.maxDuration) ? query.maxDuration : '';
+  return [
+    query.sector, query.skill, query.text, query.sort,
+    String(maxDuration), String(query.availableOnly),
+  ].join('|');
 }
 
 export function summarizeOrders(orders) {

@@ -1,7 +1,14 @@
 import {sectorLabels, skillLabels} from './catalog.js';
-import {MarketState} from './state.js';
+import {CatalogController} from './controller.js';
 
-const state = new MarketState();
+const labConfig = typeof window !== 'undefined' ? window.__MARKET_LAB_CONFIG__ : null;
+const controller = new CatalogController({
+  debounceMs: typeof labConfig?.debounceMs === 'number' ? labConfig.debounceMs : 120,
+});
+// Diagnostic / lab hook: the Chromium stream workload reads commit evidence and
+// generation state from this handle.
+window.__market = controller;
+
 const grid = document.getElementById('results');
 const summary = document.getElementById('summary');
 const status = document.getElementById('status');
@@ -12,7 +19,7 @@ const next = document.getElementById('next');
 const compare = document.getElementById('compare');
 const close = document.getElementById('close');
 const numberFormat = new Intl.NumberFormat('zh-CN');
-let pending = false;
+let detailPending = false;
 
 function mark(name) {
   performance.mark(name);
@@ -24,9 +31,9 @@ function setStatus(message, kind = 'ready') {
 }
 
 function setBusy(value) {
-  pending = value;
+  detailPending = value;
   panel.setAttribute('aria-busy', String(value));
-  compare.disabled = value || !state.selected.size;
+  compare.disabled = value || !controller.selectedOrders().length;
   for (const button of grid.querySelectorAll('[data-detail]')) {
     button.disabled = value;
   }
@@ -50,7 +57,7 @@ function card(order, selection) {
   el.append(node('p', order.skills.map(skill => skillLabels[skill]).join(' / ')));
   const actions = node('div', '', {class: 'actions'});
   const detail = node('button', '查看详情', {'data-detail': order.id});
-  detail.disabled = pending;
+  detail.disabled = detailPending;
   actions.append(detail);
   const selected = selection.includes(order.id);
   const button = node('button', selected ? '取消比选' : '加入比选', {
@@ -71,6 +78,8 @@ function draw(view) {
   if (!view.rows.length) fragment.append(node('p', '没有符合条件的订单'));
   grid.replaceChildren(fragment);
   grid.dataset.count = String(view.summary.count);
+  grid.dataset.committedSeq = String(view.seq ?? '');
+  grid.dataset.queryKey = view.queryKey ?? '';
   summary.textContent = view.summary.count + ' 个可查订单 · ¥' +
     numberFormat.format(view.summary.totalAmount);
   document.getElementById('page-number').textContent =
@@ -78,8 +87,21 @@ function draw(view) {
   document.getElementById('selection-count').textContent = String(view.selected.length);
   prev.disabled = view.page === 0;
   next.disabled = view.page + 1 >= view.pages;
-  compare.disabled = pending || !view.selected.length;
+  compare.disabled = detailPending || !view.selected.length;
 }
+
+function render() {
+  draw(controller.view());
+}
+
+controller.onCommit = () => {
+  grid.dataset.pending = 'false';
+  render();
+};
+controller.onError = (error) => {
+  grid.dataset.pending = 'false';
+  setStatus(error.message || '筛选失败', 'error');
+};
 
 function fillSelect(id, entries) {
   const select = document.getElementById(id);
@@ -95,8 +117,8 @@ async function json(path) {
 }
 
 async function showDetail(id) {
-  if (pending) return;
-  const order = state.openDetail(id);
+  if (detailPending) return;
+  const order = controller.openDetail(id);
   setBusy(true);
   panel.hidden = false;
   panel.replaceChildren(node('p', '正在加载订单详情…'));
@@ -108,7 +130,7 @@ async function showDetail(id) {
       import('./detail.js'),
       json('/api/orders/' + encodeURIComponent(id)),
     ]);
-    if (state.detailId === id) {
+    if (controller.detailId === id) {
       module.renderDetail(panel, order, data);
       mark('detail-ready');
     }
@@ -122,8 +144,8 @@ async function showDetail(id) {
 }
 
 async function showComparison() {
-  if (pending || !state.selected.size) return;
-  state.closeDetail();
+  if (detailPending || !controller.selectedOrders().length) return;
+  controller.closeDetail();
   setBusy(true);
   panel.hidden = false;
   delete panel.dataset.detailId;
@@ -131,7 +153,7 @@ async function showComparison() {
   mark('compare-start');
   try {
     const module = await import('./detail.js');
-    module.renderComparison(panel, state.view().selectedOrders);
+    module.renderComparison(panel, controller.selectedOrders());
     mark('compare-ready');
   } catch (error) {
     setStatus(error.message, 'error');
@@ -141,18 +163,55 @@ async function showComparison() {
   }
 }
 
+function readFormValues() {
+  const values = Object.fromEntries(new FormData(form));
+  values.availableOnly = form.elements.availableOnly.checked;
+  return values;
+}
+
+function markPendingFeedback(name, value) {
+  controller.recordInput(name, value);
+  grid.dataset.pending = 'true';
+  setStatus('正在按最新条件筛选…');
+}
+
+// Discrete control changes (selects and the open-only checkbox) apply right
+// away: the controller's generation/abort guard makes rapid successive changes
+// safe, and the last change always decides the visible state. Free-text and
+// number typing is coalesced by a short debounce to avoid request storms.
+// The submit button flushes immediately and keeps the original explicit-apply
+// acceptance path and timing marks.
+for (const name of ['sector', 'skill', 'sort', 'availableOnly']) {
+  form.elements[name].addEventListener('change', event => {
+    const target = event.target;
+    markPendingFeedback(name, target.name === 'availableOnly' ? String(target.checked) : target.value);
+    void controller.apply(readFormValues(), {source: 'live'});
+  });
+}
+for (const name of ['text', 'maxDuration']) {
+  form.elements[name].addEventListener('input', event => {
+    markPendingFeedback(name, event.target.value);
+    controller.schedule(readFormValues());
+  });
+}
+
 form.addEventListener('submit', event => {
   event.preventDefault();
   mark('filter-start');
-  try {
-    const values = Object.fromEntries(new FormData(form));
-    values.availableOnly = form.elements.availableOnly.checked;
-    draw(state.setQuery(values));
-    mark('filter-ready');
-    setStatus('筛选完成');
-  } catch (error) {
+  grid.dataset.pending = 'true';
+  const values = readFormValues();
+  void controller.apply(values, {source: 'submit'}).then(view => {
+    if (view) {
+      // onCommit already rendered; render once more from the synchronous view
+      // so selection state changed between commit and resolution is included.
+      render();
+      mark('filter-ready');
+      setStatus('筛选完成');
+    }
+  }).catch(error => {
+    grid.dataset.pending = 'false';
     setStatus(error.message, 'error');
-  }
+  });
 });
 
 grid.addEventListener('click', event => {
@@ -162,7 +221,8 @@ grid.addEventListener('click', event => {
     void showDetail(button.dataset.detail);
   } else if (button.dataset.select) {
     try {
-      draw(state.toggleSelection(button.dataset.select));
+      const order = controller.getOrder(button.dataset.select);
+      draw(controller.toggleSelection(order));
       setStatus('比选已更新');
     } catch (error) {
       setStatus(error.message, 'error');
@@ -170,11 +230,17 @@ grid.addEventListener('click', event => {
   }
 });
 
-prev.addEventListener('click', () => draw(state.movePage(-1)));
-next.addEventListener('click', () => draw(state.movePage(1)));
-compare.addEventListener('click', showComparison);
+prev.addEventListener('click', () => {
+  grid.dataset.pending = 'true';
+  void controller.movePage(-1);
+});
+next.addEventListener('click', () => {
+  grid.dataset.pending = 'true';
+  void controller.movePage(1);
+});
+compare.addEventListener('click', () => void showComparison());
 close.addEventListener('click', () => {
-  state.closeDetail();
+  controller.closeDetail();
   panel.hidden = true;
   panel.replaceChildren();
   delete panel.dataset.detailId;
@@ -186,8 +252,9 @@ async function start() {
   fillSelect('skill', skillLabels);
   mark('market-start');
   try {
-    const orders = await json('/api/orders');
-    draw(state.replaceOrders(orders));
+    const view = await controller.apply({}, {source: 'startup'});
+    if (!view) throw new Error('订单目录加载失败');
+    render();
     setStatus('订单已加载');
     document.body.dataset.ready = 'true';
     mark('market-ready');
